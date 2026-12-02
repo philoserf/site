@@ -1,6 +1,6 @@
 {
   "name": "site",
-  "compatibility_date": "2026-10-12",
+  "compatibility_date": "2026-12-01",
   // Runs before every deploy, on a Mac or in Workers Builds. Workers Builds
   // clones shallow, which gives every post the head commit's date under
   // enableGitInfo, so fetch full history first (and fail if that fails). Hugo
