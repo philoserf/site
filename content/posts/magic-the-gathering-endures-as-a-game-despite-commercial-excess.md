@@ -1,7 +1,7 @@
 ---
 title: "Magic: The Gathering endures as a game despite commercial excess"
 description: Magic made $1.7 billion in 2025, and its newest Commander decks cost $74.99. The game is thriving. How much of what made it worth playing can survive a company this determined to sell?
-date: 2027-04-05
+date: 2027-03-15
 ---
 
 Magic: The Gathering, which Richard Garfield created and Wizards of the Coast published in 1993, is still one of the most sophisticated competitive games ever made, a rich medium for personal expression, and an increasingly aggressive business. Garfield built it partly to meet the need for a game that was quick to play with minimal equipment and would go over well at conventions, and his main mechanical inspiration was Cosmic Encounter, whose wildly different alien powers showed how exceptions to shared rules could generate variety.

@@ -58,7 +58,7 @@ Sources:
 
 - Olga Mayoral, Jordi Solbes, José Cantó and Tatiana Pina, [_What Has Been Thought and Taught on the Lunar Influence on Plants in Agriculture? Perspective from Physics and Biology_](https://doi.org/10.3390/agronomy10070955) (Agronomy, 2020)
 - Jeevan R. Singiri et al., [_Moonlight Is Perceived as a Signal Promoting Genome Reorganization, Changes in Protein and Metabolite Profiles and Plant Growth_](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10004791/) (Plants, 2023)
-- Mark Green, [_The Atheopagan Calendar of Moons: An Optional Set of New Observances_](https://atheopaganism.org/2020/09/01/the-atheopagan-calendar-of-moons-an-optional-set-of-new-observances/) (Atheopaganism, 2020)
+- Mark Green, [_The Atheopagan Calendar of Moons: An Optional Set of New Observances_](https://web.archive.org/web/20260614061615/https://atheopaganism.org/2020/09/01/the-atheopagan-calendar-of-moons-an-optional-set-of-new-observances/) (Atheopaganism, 2020)
 - John Halstead, [_Why the Wheel of the Year Doesn't Make Sense to Me Anymore_](https://naturalisticpaganism.org/2024/02/27/no-nonsense-paganism-why-the-wheel-of-the-year-doesnt-make-sense-to-me-anymore/) (Naturalistic Paganism, 2024)
 - Naturalistic Paganism, [_Rituals_](https://naturalisticpaganism.org/practice/rituals/), on Jon Cleland Host's thermistices and equitherms
 - Michigan Department of Natural Resources, [_Rogue River Natural River Plan_](https://www.michigan.gov/documents/Rogue_River_Plan_22967_7.pdf)

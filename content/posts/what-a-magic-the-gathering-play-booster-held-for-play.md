@@ -1,6 +1,6 @@
 ---
-description: For nearly three years, from Murders at Karlov Manor to Reality Fracture, the draft pack was the Play Booster. What did its fourteen cards hold, and how often did a rare turn up beyond the one it promised?
 title: What a Magic The Gathering Play Booster held for play
+description: For nearly three years, from Murders at Karlov Manor to Reality Fracture, the draft pack was the Play Booster. What did its fourteen cards hold, and how often did a rare turn up beyond the one it promised?
 date: 2027-01-29
 ---
 

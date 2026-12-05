@@ -1,6 +1,6 @@
 ---
-description: A Nauctis Booster Pack holds fourteen cards, and one of them is a basic land nobody needs. What do the other thirteen give a drafter, and how many rares can one pack hold?
 title: What a Magic The Gathering Booster Pack holds for play
+description: A Nauctis Booster Pack holds fourteen cards, and one of them is a basic land nobody needs. What do the other thirteen give a drafter, and how many rares can one pack hold?
 date: 2027-01-25
 ---
 
