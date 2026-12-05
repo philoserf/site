@@ -1,7 +1,7 @@
 ---
 title: Magic is a system for interpreting other fictional worlds
 description: Magic's Star Trek cards have a rule that counts your creature types and leaves the Borg out. A picture of Captain Kirk would be licensing. Is a rule like that something more?
-date: 2027-04-09
+date: 2027-03-22
 ---
 
 Magic's Star Trek cards have a rule called federation. It counts the different creature types you control and leaves the Borg out of the count. A card with Captain Kirk's picture on it would be licensing. A rule that makes you weigh the Federation's diversity against the Borg's sameness says something about Star Trek, and it says it in Magic's own terms.
