@@ -20,20 +20,18 @@ The next morning, I pursue the nature of time. By the weekend, the rise and fall
 
 Education would become an expedition rather than a procession.
 
-My intellectual development would differ in several ways. I would meet hard ideas years before school offered them, and connect subjects that seemed unrelated until connecting them became a habit. Age and credentials would matter less. The model would help me say things I had no words for yet, and my curiosity would never wear out anyone's patience.
+I would meet hard ideas years before school offered them, and connect subjects that seemed unrelated until connecting them became a habit. Age and credentials would matter less. The model would help me say things I had no words for yet, and my curiosity would never wear out anyone's patience.
 
 But there would also be losses.
 
-Hard-won knowledge builds resourcefulness. Unanswered questions invite speculation. Boredom breeds imagination. Struggling to say an idea makes it precise. A model that explains too soon cuts all of that short.
+Hard-won knowledge builds resourcefulness, unanswered questions invite speculation, and boredom breeds imagination. Struggling to put an idea into words sharpens it. A model that explains too soon cuts all of that short.
 
 I might also mistake its verbal fluency for understanding, its confidence for authority, and its responsiveness for companionship.
 
-The ideal model for my eight-year-old self would not be the one that answered every question. It would be the one that recognized when to explain, when to challenge, when to introduce a competing interpretation, and when to leave a question unresolved.
+The ideal model for my eight-year-old self would know when to explain, when to challenge, when to offer a competing interpretation, and when to leave a question unresolved.
 
-Given the interests I followed over the decades since, the greatest gain would have been a coherent intellectual life begun early, free of the school timetable.
+Given the interests I followed over the decades since, the greatest gain would be a coherent intellectual life begun early, free of the school timetable.
 
-At sixty-four, I finally have what my eight-year-old self would scarcely have dared imagine: an instrument that can follow nearly every line of my curiosity.
+At sixty-four, I finally have what my eight-year-old self would scarcely have dared imagine: a model that can follow nearly every line of my curiosity.
 
 I bring to it what that child could not have had—more than half a century of experience, accumulated knowledge, unresolved questions, intellectual disappointments, and unexpected connections.
-
-The opportunity is to discover what remains possible when that curiosity finally meets an instrument that can keep pace with it.

@@ -1,7 +1,7 @@
 ---
 title: Local nature-based spirituality as a practice of attention
 description: A forest becomes an inventory of species, a river a channel carrying a measurable volume of water. Knowledge has to cut the world apart to work. What restores what the cutting hides, without giving up the knife?
-date: 2027-02-10
+date: 2026-12-24
 ---
 
 A spiritual future may lie less in another universal religion than in the recovery of a local religious sensibility: practices of attention rooted in particular watersheds, seasons, species, neighborhoods, and forms of work. Such a spirituality requires no agreement about a supervising deity or the structure of ultimate reality. It begins from a simpler recognition. Human beings need repeated ways to notice where they are, acknowledge dependence, respond to loss, and place individual life within a reality larger than the self.

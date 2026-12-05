@@ -4,10 +4,14 @@ description: A language model will write a thousand fluent words on anything, in
 date: 2026-12-10
 ---
 
-The LLM has made words nearly effortless to produce, but not worthwhile ideas.
+LLMs have made words nearly effortless to produce, but not worthwhile ideas.
 
-The scarcity has shifted. Where once the challenge was articulation, increasingly it is discernment: knowing what is worth saying, what is being said, and when enough has been said.
+The scarcity has shifted. The challenge was once articulation; now it is discernment: knowing what is worth saying, what is being said, and when enough has been said.
 
 Fluency is cheap. Judgment remains expensive.
 
-The most valuable capability of a mature LLM will be knowing when to stop.
+The most valuable thing a mature LLM can do will be to know when to stop.
+
+{{< callout note >}}
+LLMs became truly useful in December 2025.
+{{< /callout >}}
