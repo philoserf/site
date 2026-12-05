@@ -35,7 +35,5 @@ Most prereleases run three or four rounds; ask the store whether matches are bes
 
 ## See also
 
-- How to draft and build a booster draft deck
-- How to draft a cube and build the deck
+- [How to draft and build a booster draft deck](/posts/how-to-draft-and-build-a-booster-draft-deck/)
 - [Getting started with Magic in 2027 constructed and draft](/posts/getting-started-with-magic-in-2027-constructed-and-draft/)
-- How to decide mulligans and play or draw
