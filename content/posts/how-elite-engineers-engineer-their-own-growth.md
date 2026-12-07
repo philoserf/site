@@ -14,4 +14,4 @@ Most had a mentor who redirected their trajectory at a critical moment. But they
 
 They work hard. Lots of people work hard. Elite engineers invest the margin in personal growth. When that odd hour or two won't yield a great feature, it can still yield useful learning. Over years, those hours compound.
 
-The pattern holds: depth plus breadth, success plus failure, guidance plus self-direction, urgency plus slack. Not balanced perfectly, but present consistently. Senior level isn't reached once—it's maintained through deliberate exposure to the conditions that build judgment.
+The pattern holds: depth plus breadth, success plus failure, guidance plus self-direction, urgency plus slack. Elite level isn't reached once—it's maintained through deliberate exposure to the conditions that build judgment.

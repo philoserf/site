@@ -14,7 +14,7 @@ But "more" conceals a problem. More impact on what?
 
 If the measure is wealth, lifespan, or status, chance often wins. If it is the quality of a Tuesday, the trust between two people, or the kind of person one becomes, small choices may decide almost everything. Gross consequence and lived consequence differ. The first can be measured from outside. The second is known only from within.
 
-Control is not a clean division between what is yours and what is not. It is a gradient. The same shock lands differently according to what existed before it: savings, skills, friendships, habits, health, the ability not to panic. None of these prevents recession, illness, or loss. They can, however, alter what follows. The uncontrollable sets the terms; the response, partly chosen and partly inherited, sets the rate of exchange.
+Control runs along a gradient between what is yours and what is not. The same shock lands differently according to what existed before it: savings, skills, friendships, habits, health, the ability not to panic. None of these prevents recession, illness, or loss. They can, however, alter what follows. The uncontrollable sets the terms; the response, partly chosen and partly inherited, sets the rate of exchange.
 
 People are not masters of their fate but shaped participants in it. Fortune does not write on blank paper—it meets a surface already formed by temperament, circumstance, and practice, then leaves a different mark on each life.
 
@@ -28,7 +28,7 @@ Recognizing the power of chance corrects that error. It restores weight to inher
 
 Yet the correction can go too far. If the large things are settled elsewhere, the small things may begin to seem pointless. That gets the leverage backward. Small choices are weak one at a time, but they repeat. Repetition lets them compound.
 
-A saved sum cannot stop a recession, but it can buy time. A friendship cannot prevent illness, but it can change the experience of being ill. A habit of patience does not alter what happened, but it alters what happens next. None of these cancels fate. They change the conditions under which fate is met.
+A saved sum cannot stop a recession, but it can buy time. A friendship cannot prevent illness, but it can change the experience of being ill. A habit of patience does not alter what happened, but it alters what happens next. Each changes the conditions under which fate is met.
 
 Choice therefore matters less as command than as preparation. Its power is seldom dramatic. It does not usually choose the event. It builds the person who will encounter it.
 

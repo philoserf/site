@@ -12,7 +12,7 @@ A friend invites you to a networking event. Your response: "I should probably go
 
 Genuine alignment produces clarity. Hesitation indicates competing values, hidden costs, or social pressure overriding actual desire. The "hell yes" response skips the analysis and asks your gut. Your immediate emotional reaction contains information that rational deliberation obscures or rationalizes away.
 
-Most applicable to discretionary choices where you have genuine agency—social invitations, creative projects, career opportunities, relationship decisions. Less applicable to necessary obligations or situations where immediate enthusiasm isn't the relevant metric. Long-term skill development requires commitment through stretches when you don't feel like it.
+The heuristic applies best to discretionary choices where you have genuine agency—social invitations, creative projects, career opportunities, relationship decisions. It applies less to necessary obligations or situations where immediate enthusiasm isn't the relevant metric. Long-term skill development requires commitment through stretches when you don't feel like it.
 
 Attention and time are scarce. In environments of artificial abundance—infinite entertainment, social obligations, professional opportunities—saying yes by default scatters your effort and breeds resentment. Raising the threshold leaves room for commitments that sustain your energy rather than drain it.
 

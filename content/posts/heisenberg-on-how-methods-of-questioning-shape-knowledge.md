@@ -8,7 +8,7 @@ date: 2026-06-08
 
 We never encounter reality directly, only reality as filtered through our tools, theories, and approaches. Heisenberg, working in quantum mechanics where measuring inevitably disturbs the system, recognized that our methods of inquiry shape what we can discover.
 
-In physics, the observer effect shows different experimental setups yielding different results. Nature is consistent; each method extracts specific information while obscuring others. When we measure a particle's position precisely, we lose information about its momentum. The method determines the answer.
+In physics, the observer effect shows different experimental setups yielding different results. Nature is consistent; each method extracts some information and obscures the rest. When we measure a particle's position precisely, we lose information about its momentum. The method determines the answer.
 
 Beyond physics, the same logic holds. Every framework we use—scientific paradigms, cultural lenses, language itself—acts as a "method of questioning" that highlights certain aspects of reality while hiding others. An economist studying human behavior sees different patterns than a psychologist or anthropologist studying the same phenomena, not because one is wrong, but because each discipline's methods reveal different facets.
 

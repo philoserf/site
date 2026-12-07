@@ -16,11 +16,11 @@ Provincial rule was improvised and poorly supervised. Military commands lengthen
 
 Rome failed to adapt its institutions at the pace of its expansion. The Senate remained advisory, not executive. Assemblies built for face-to-face participation became clumsy in a huge city. Magistracies meant for local, short-term service were stretched into imperial administration. Informal norms couldn't restrain men who commanded legions and provinces.
 
-The result wasn't sudden collapse but drawn-out instability. The last century of the Republic looks less like decadence than systemic strain. The Gracchi, Marius, Sulla, Pompey, and Caesar weren't freaks. They were responses—often violent—to institutional mismatch. Augustus prevailed not by abolishing the Republic but by aligning power with reality while preserving its forms.
+The result was drawn-out instability. The last century of the Republic looks less like decadence than systemic strain. The Gracchi, Marius, Sulla, Pompey, and Caesar were responses—often violent—to institutional mismatch. Augustus prevailed not by abolishing the Republic but by aligning power with reality while preserving its forms.
 
-This reframes American comparisons. The parallel isn't a shared lifespan. It's the problem of governing at a scale far beyond what the original institutions assumed.
+This reframes American comparisons. The parallel is the problem of governing at a scale far beyond what the original institutions assumed.
 
-The American constitution was written for a small agrarian federation on the Atlantic coast. It now governs a continental, then global, power with permanent military commitments, concentrated wealth, and instant communication. Much has depended on informal norms, restraint, and workarounds.
+The American constitution was written for a small agrarian federation on the Atlantic coast. It came to govern a continental, then global, power with permanent military commitments, concentrated wealth, and instant communication. Much has depended on informal norms, restraint, and workarounds.
 
 Adaptation has come mainly through interpretation, administration, and custom, not redesign. That brings flexibility and continuity, but also risk. When informal fixes pile up without clear realignment of authority and responsibility, strain concentrates where the system is weakest: executive power, representation, civil–military boundaries, and the conversion of public will into action.
 

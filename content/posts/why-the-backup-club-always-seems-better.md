@@ -42,7 +42,7 @@ A golfer may find this discouraging. No permanent answer waits in the garage. No
 
 It may also be liberating. The search can stop. The player can choose sound equipment, learn its limits, and stop asking it to carry responsibilities that belong to the swing.
 
-Players of hickory golf encounter this lesson quickly. Their clubs are often decades older than they are. The equipment is fixed, limited, and plainly imperfect. There is little room for fantasies about revolutionary technology. A hickory club will not rescue a poor decision or turn every awkward lie into a standard shot.
+Players of hickory golf learn this lesson quickly. Their clubs are often decades older than they are. The equipment is fixed, limited, and plainly imperfect. There is little room for fantasies about revolutionary technology. A hickory club will not rescue a poor decision or turn every awkward lie into a standard shot.
 
 Attention therefore shifts from replacement to adaptation. The question is no longer, "How can this club save me?" It becomes, "What shot does this club invite me to play?"
 

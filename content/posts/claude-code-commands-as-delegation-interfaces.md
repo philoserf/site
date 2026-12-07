@@ -28,7 +28,7 @@ A command does not invoke logic or execute steps. It establishes responsibility.
 
 Delegation is descriptive, not mechanical. Commands avoid explicit invocation syntax or procedural directives. They rely on language Claude can interpret. They make intent clear without encoding execution.
 
-This keeps commands small and stable, while complexity accumulates in the skills and agents. If a command feels procedural, it has crossed the boundary—a key failure mode.
+This keeps commands small and stable, while complexity accumulates in the skills and agents. If a command feels procedural, it has crossed the boundary.
 
 ## Skills vs. Agents
 
@@ -40,7 +40,7 @@ From the command's perspective, it simply names the delegate. Claude handles the
 
 Some commands require more surface area. Validation commands, for example. They specify what is being evaluated, relevant dimensions, and expected output.
 
-Even then: description, not logic. The delegated capability enforces the rules.
+Even then, the command describes and the delegated capability enforces the rules.
 
 ## Argument Passing Without Plumbing
 
@@ -65,5 +65,3 @@ The system behaves more like an API contract than a shell alias.
 ## The Mental Model
 
 A command tells Claude who should handle this. A skill or agent decides how it is handled.
-
-That's it.

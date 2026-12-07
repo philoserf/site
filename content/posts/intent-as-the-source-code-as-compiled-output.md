@@ -16,7 +16,7 @@ We're where programmers were when they didn't fully trust the compiler and kept 
 
 That has it backwards.
 
-The test: if you lose the code but keep the PRD, can you recover? With a good enough agent, yes. If you lose the PRD but keep the code, can you recover the intent? Not reliably. Comments lie, variable names mislead, and what the code does is not always what it was meant to do. Intent doesn't survive well in code. It never has. We built entire practices—documentation, code review, design logs—trying to preserve it. Those practices exist because code is an imperfect record of intent.
+The test: if you lose the code but keep the PRD (the product requirements document), can you recover? With a good enough agent, yes. If you lose the PRD but keep the code, can you recover the intent? Not reliably. Comments lie, variable names mislead, and what the code does is not always what it was meant to do. Intent doesn't survive well in code. It never has. We built entire practices—documentation, code review, design logs—trying to preserve it. Those practices exist because code is an imperfect record of intent.
 
 The PRD is the complete record.
 
@@ -30,6 +30,6 @@ Precise specification—what a system should do, what it shouldn't, what success
 
 The same PRD, handed to multiple agents, produces multiple independent implementations. Where they diverge on an underspecified requirement, the PRD is the bug. Where they converge, you have evidence of a defensible design. The PRD becomes a tool for controlled experimentation.
 
-Charles Simonyi coined Intentional Programming at Microsoft Research in 1995. Donald Knuth gave us Literate Programming—code and explanation interleaved. Both were naming the same problem: the gap between what we mean and what we write. Neither solved it. Simonyi's work came too early. Literate programming demanded more discipline than programmers would give it. What's different now is that the agent bridges the gap. The problem Simonyi and Knuth were working on finally has a solution.
+Charles Simonyi coined Intentional Programming at Microsoft Research in 1995. Donald Knuth gave us Literate Programming—code and explanation interleaved. Both were naming the same problem: the gap between what we mean and what we write. Neither solved it. Simonyi's work came too early. Literate programming demanded more discipline than programmers would give it. What's different now is that the agent bridges the gap.
 
-Intent-first development isn't a new idea. It's an old one, finally made practical.
+Intent-first development is an old idea, finally made practical.

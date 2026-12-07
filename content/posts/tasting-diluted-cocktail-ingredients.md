@@ -9,6 +9,6 @@ date: 2024-06-01
 3. Take notes
 4. Repeat
 
-I use this method with bases, bitters, liquors, juices, and syrups. Diluting each with water and tasting them over time helps understand each ingredient. I experimented with various ratios—7ml of this and 45ml of that—before settling on 14ml per liter, except for hot-spicy ingredients like Scrappy's Fire Tincture.
+I use this method with bases, bitters, liquors, juices, and syrups. Diluting each with water and tasting it over time helps me understand it. I experimented with various ratios—7ml of this and 45ml of that—before settling on 14ml per liter, except for hot-spicy ingredients like Scrappy's Fire Tincture.
 
 Next: [Anatomy of a 90-minute downtempo playlist arc](/posts/anatomy-of-a-90-minute-downtempo-playlist-arc/), attention to a running order.

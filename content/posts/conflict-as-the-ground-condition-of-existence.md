@@ -14,7 +14,7 @@ Accepting permanent conflict demands skills most people never build. People who 
 
 Adaptive systems live far from equilibrium, sustained by dynamic tension between order and chaos. Too much stability breeds brittleness; too much flux breeds disintegration. Life sits between them.
 
-Healthy relationships sustain difference rather than demand conformity. Productive organizations balance competing priorities rather than improve a single metric. Mature people face what they'd rather deny rather than project it. Democratic societies build structures for disagreement rather than enforce consensus.
+Healthy relationships sustain difference rather than demand conformity. Productive organizations balance competing priorities rather than improve a single metric. Mature people face what they'd rather deny instead of projecting it. Democratic societies build structures for disagreement rather than enforce consensus.
 
 The "richness of varieties of experience" emerges only when opposing forces keep pressing against each other. Monocultures—psychological, social, ecological—trade resilience for efficiency.
 
