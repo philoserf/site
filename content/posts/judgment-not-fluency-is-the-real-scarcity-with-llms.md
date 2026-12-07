@@ -10,7 +10,7 @@ The scarcity has shifted. The challenge was once articulation; now it is discern
 
 Fluency is cheap. Judgment remains expensive.
 
-The most valuable thing a mature LLM can do will be to know when to stop.
+The most valuable thing a mature LLM can do is know when to stop.
 
 {{< callout note >}}
 LLMs became truly useful in December 2025.

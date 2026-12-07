@@ -10,7 +10,7 @@ The resistance isn't to difficulty—people willingly suffer for immediate pleas
 
 They seek out negative feedback. Asking for criticism. Testing assumptions against reality. Admitting ignorance. Measuring actual results against imagined progress. Everyone carries a story in which they're already competent, already trying hard enough, already doing what matters. Successful people let evidence take that story apart.
 
-They repeat what is no longer new. Drilling basics after initial competence. Maintaining systems after the interesting design phase. Following through on commitments after enthusiasm fades. Everyone craves novelty, and repetition feels like stagnation. Repetition builds capability anyway.
+They repeat what is no longer new. Drilling basics after initial competence. Maintaining systems after the interesting design phase. Following through on commitments after enthusiasm fades. Everyone craves novelty, and repetition feels like stagnation. Repetition still builds capability.
 
 They act under ambiguity. Moving forward with incomplete information. Making decisions that foreclose other options. Committing resources to specific directions. Certainty, permission, and the perfect plan never arrive. Every choice has costs; they choose anyway.
 

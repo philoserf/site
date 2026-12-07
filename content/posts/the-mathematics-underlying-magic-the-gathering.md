@@ -148,7 +148,7 @@ You can seldom compute it exactly, but it names the right target.
 
 Spend two mana to remove a creature your opponent paid five for. You each lost one card, but they spent more mana on the exchange, and you may now be well ahead on tempo.
 
-Tempo isn't speed. It is how far each player's position has developed over time. A player who forces the opponent to spend whole turns answering cheap threats can pull ahead without ever gaining a card. That is why aggressive decks will trade cards inefficiently to keep up pressure, and why control decks take early damage so they can deploy stronger answers later.
+Tempo is how far each player's position has developed over time. A player who forces the opponent to spend whole turns answering cheap threats can pull ahead without ever gaining a card. That is why aggressive decks will trade cards inefficiently to keep up pressure, and why control decks take early damage so they can deploy stronger answers later.
 
 What a resource is worth depends on when you can use it as much as on how much of it you hold.
 
@@ -160,7 +160,7 @@ Your 3/3 (three power, three toughness) attacks into an opposing 5/5. Your oppon
 
 Your best choice depends partly on what your opponent believes about you. If you never bluff, they learn that an attack means a trick. If you always bluff, they learn to block. The strongest play is sometimes to vary your actions on purpose, which game theory calls a _mixed strategy_.
 
-Frank Karsten worked through exactly this in his 2007 article "Introduction to Game Theory," where a simplified combat model shows randomized bluffing beating a predictable strategy. The idea underneath is the Nash equilibrium: a pair of strategies in which neither player gains by changing theirs alone.
+Frank Karsten worked through this in his 2007 article "Introduction to Game Theory," where a simplified combat model shows randomized bluffing beating a predictable strategy. The idea underneath is the Nash equilibrium: a pair of strategies in which neither player gains by changing theirs alone.
 
 Real games are messier, since decks, hands, and futures are only partly known. The principle holds anyway: the correct action is often a strategy that accounts for how your opponent might respond.
 

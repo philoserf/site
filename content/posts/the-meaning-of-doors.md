@@ -12,7 +12,7 @@ So we leave a hole, then give ourselves the power to close it. The door lets us 
 
 That gives an ordinary object a great deal of meaning. An open door can be an invitation; a closed one, privacy or rejection. A locked door protects someone and excludes someone else. A knock asks permission to cross a boundary only an inch thick.
 
-Crossing a door changes what you may do. You enter a classroom, a courtroom, a bedroom. Same person, another set of permissions.
+Walking through a door changes what you may do. You enter a classroom, a courtroom, a bedroom. Same person, another set of permissions.
 
 Most doors have no lock. A closed one stops nearly everyone anyway: the handle would turn, but we knock, or wait, or walk away. The lock is for the few who would ignore that. Everyone else stops at the wood.
 

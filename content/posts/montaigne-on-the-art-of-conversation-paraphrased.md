@@ -26,3 +26,5 @@ Conversation also reveals character. Some people can't tolerate contradiction. O
 I don't expect agreement. I expect engagement. The point is refinement. Thought improves through friction, as long as the friction is clean.
 
 If conversation fails, it's usually because we've mistaken it for combat or theater. It's neither. It's a shared search. And like any serious craft, it demands discipline: attention, humility, and the courage to change your mind.
+
+See also: [Montaigne and the essay as attempt](/posts/montaigne-and-the-essay-as-attempt/)

@@ -19,3 +19,5 @@ Bakunin helps clarify the danger, though not in the way his most famous sentence
 Institutions that manipulate reality therefore face a danger more severe than exposure. They teach everyone else to regard truth as another instrument of power. Once that lesson has spread, corrections sound like propaganda, authority looks like fraud, and every defeat invites invention. The system loses not only the public's trust but its ability to restore trust by telling the truth.
 
 Nihilism begins where Bakunin's hope ends. It destroys because destruction proves something can still be done, not because it clears ground for anything better. A democracy can survive lies while enough people still expect truth to matter. It enters deeper trouble when disbelief itself becomes a source of pleasure and power.
+
+See also: [Why the institutional distrust cycle has no internal brake](/posts/why-the-institutional-distrust-cycle-has-no-internal-brake/)

@@ -17,3 +17,5 @@ A real handover takes three transitions:
 - Intellectual: the party finds a governing philosophy for this moment instead of refining the assumptions of the Clinton, Obama, and Biden years.
 
 The first is underway, and it is the cheapest. The second is contested, and it costs incumbents their gavels. The third is unresolved, and it decides whether the new majority governs differently or only governs. Until all three are done, the party will have changed its personnel without changing its operating system.
+
+See also: [Elections alone don't give the people lasting power](/posts/elections-alone-dont-give-the-people-lasting-power/)

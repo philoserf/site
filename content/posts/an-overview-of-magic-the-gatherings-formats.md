@@ -189,7 +189,7 @@ Some of Magic's most interesting formats began outside Wizards, with their own r
 
 ### Premodern
 
-Premodern covers Fourth Edition (1995) through Scourge (2003): the core sets from Fourth through Seventh Edition, Ice Age and Alliances, and the Mirage, Tempest, Urza, Mercadian Masques, Invasion, Odyssey, and Onslaught blocks. That span includes the Exodus, Urza, Classic Sixth Edition, and Masques years.
+Premodern covers Fourth Edition (1995) through Scourge (2003): the core sets from Fourth through Seventh Edition, Ice Age and Alliances, and the Mirage, Tempest, Urza, Mercadian Masques, Invasion, Odyssey, and Onslaught blocks.
 
 It plays under today's rules and keeps its own banned list to keep games interesting and stop any one strategy from taking over. Premodern is a strong example of players stewarding a format themselves. Its community keeps that era running as a living competitive game.
 
@@ -231,7 +231,7 @@ Battle Box skips deckbuilding. Players draw from a shared, curated collection, o
 
 ### Dandan / Forgetful Fish
 
-Dandan, named for the card Dandân, is a shared-deck format. Both players draw from one library and often share a graveyard. The deck is built from a small set of cards and some unusual library-manipulation effects, and because both players draw from the same pile, every choice changes what the opponent can do. Dandan shows how a handful of existing cards can be rearranged into something very unlike ordinary Magic.
+Dandan, named for the card Dandân, is a shared-deck format. Both players draw from one library and often share a graveyard. The deck is built from a small set of cards and some unusual library-manipulation effects, and because the library is shared, every choice changes what the opponent can do. Dandan shows how a handful of existing cards can be rearranged into something very unlike ordinary Magic.
 
 ## Historical formats and names
 

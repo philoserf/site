@@ -46,7 +46,7 @@ Reality Fracture published odds for every slot. Counting every version of a card
 
 ## The List and Special Guests
 
-The List and Special Guests were cards from outside the set, reprinted into its packs. The first Play Boosters put a List card in the seventh slot about one pack in eight; by Reality Fracture, only Special Guests remained, in 1 pack in 55. They were legal in that set's draft and sealed decks like any card you opened, but they weren't designed for its Limited environment, so you judged each by what it did in your deck, not by its rarity.
+The List and Special Guests were cards from outside the set, reprinted into its packs. The first Play Boosters put a List card in the seventh slot about one pack in eight; by Reality Fracture, only Special Guests remained, in one pack in 55. They were legal in that set's draft and sealed decks like any card you opened, but they weren't designed for its Limited environment, so you judged each by what it did in your deck, not by its rarity.
 
 ## What a draft or sealed pool held
 

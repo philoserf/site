@@ -70,7 +70,7 @@ Even so, Theros showed a skill that reached well beyond individual cards: its de
 
 Theros also arrived as the wider culture was shifting. Commander was popular enough for its own products, Cube was emerging into view, and streaming, strategy writing, and analytical tools were changing how people met the game. Magic no longer had one competitive ladder at its center. A player could choose constructed tournaments, Limited, casual multiplayer, or private environments, and the idea of a single central Magic was starting to dissolve. For someone formed by the Urza-to-Masques years, Theros was familiar and different at once. Lands, mana, creatures, spells, resource management, uncertainty, and interaction were all intact, but the designers now understood far better how to make a compelling environment. The game had grown up.
 
-## The second absence: Magic becomes an ecosystem, 2014–2026
+## The second absence: Magic branches out, 2014–2026
 
 The years after Theros changed Magic in other ways. The rules kept evolving, but nothing rivaled the arrival of the stack in 1999. The important changes were in community, formats, and the company's commercial strategy.
 
@@ -112,7 +112,7 @@ That tension has grown more visible as Magic split into formats, but it was ther
 
 ## Three Magics, one invention
 
-The three encounters do not trace a simple line of improvement. Publisher and players have both grown more sophisticated, and sophistication does not guarantee a better experience. A system can grow richer and harder to navigate at once. It can become easier to enter while losing some of its character. It can offer more choices while making it harder to find the one a player values. Foundations is telling because it tacitly admits that a game that keeps expanding must eventually separate novelty from permanence. Some mechanics prove essential, some stories strengthen the game, and some commercial innovations improve play; thirty years of additions are not all equally valuable. Sixth Edition took on that problem at the level of rules, discarding historical complications for a clearer system. Foundations takes it on at the level of design history, trying to name a durable set of mechanics, interactions, and strategic identities.
+The three encounters do not trace a simple line of improvement. Publisher and players have both grown more sophisticated, and sophistication does not guarantee a better experience. A system can grow richer and harder to navigate at once. It can become easier to enter while losing some of its character. It can offer more choices while making it harder to find the one a player values. Foundations is telling because it tacitly admits that a game that keeps expanding must eventually separate novelty from permanence. Some mechanics prove essential, some stories strengthen the game, and some commercial innovations improve play; thirty years of additions are not all equally valuable.
 
 Neither can settle the question, because the meaning of Magic lives in the relationship between the system and the people who choose to play it, beyond anything in the publisher's rules, card choices, or release schedule. One group finds its ideal Magic in the escalating power and broken combinations of Urza's Saga. Another prefers the coordinated mythology of Theros. Others value multiplayer negotiation, competitive precision, intricate drafts, or the freedom to build their own card pools. These are different answers to what the game is for.
 

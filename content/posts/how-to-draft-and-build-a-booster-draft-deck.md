@@ -4,7 +4,7 @@ description: Eight players, three packs each, and 42 picks. The deck you end wit
 date: 2027-01-21
 ---
 
-How to draft a booster draft and build the deck it leads to. The principles hold from set to set; each set's archetypes change the details. For where draft sits among the formats, see [An overview of Magic The Gathering's formats](/posts/an-overview-of-magic-the-gatherings-formats/).
+How to play a booster draft and build the deck it leads to. The principles hold from set to set; each set's archetypes change the details. For where draft sits among the formats, see [An overview of Magic The Gathering's formats](/posts/an-overview-of-magic-the-gatherings-formats/).
 
 ## The shape of a draft
 
@@ -31,9 +31,9 @@ Early picks take the strongest card; later picks take the card that fits. A long
 2. Removal. Cheap, unconditional removal first.
 3. Evasive and efficient creatures.
 4. Everything else that is playable.
-5. Filler and tricks. Combat tricks and narrow cards go late and make the deck last.
+5. Filler and tricks. Combat tricks and narrow cards go late and fill the deck's last slots.
 
-Each set's design team builds ten two-color archetypes, one per color pair, and signals them with gold uncommons, the "signposts." Read the signposts before the draft (a set's release notes and its gold uncommons list them), and you know what each pair wants.
+Each set's design team builds ten two-color archetypes, one per color pair, and signals them with gold uncommons, the "signposts." Read the signposts before the draft (a set's release notes list them), and you know what each pair wants.
 
 ## Reading signals
 

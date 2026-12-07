@@ -15,3 +15,5 @@ The weakness is in treating the people as if we were already an organized actor.
 That points to a harder question than whether elections work: what would give ordinary people durable power that officials and owners must answer to between elections?
 
 A republic can declare the people sovereign while leaving them poorly equipped to act as sovereigns. The declaration is no substitute for the equipment.
+
+See also: [Replacing leaders isn't the same as transferring power](/posts/replacing-leaders-isnt-the-same-as-transferring-power/)

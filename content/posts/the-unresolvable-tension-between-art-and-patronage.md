@@ -10,7 +10,7 @@ What makes the tension unresolvable rather than merely inconvenient is that patr
 
 And yet the opposite fantasy—the artist utterly free of patrons, making work for no one—is a different kind of silence. Art that reaches no one is not purer; it is merely unheard, and the conditions that allow someone to make unheard art for decades are themselves a form of patronage. The trust fund is a patron. Tenure is a patron. The spouse with the steady job is a patron. Refusing the commission relocates the problem somewhere quieter and harder to see.
 
-Both horns are real: accept patronage and the work bends toward the patron's world; refuse it and a less visible patron pays instead. Serious artists don't solve this; they negotiate it in the work itself—choosing which compromises are generative and which are corrosive, which constraints sharpen the work and which hollow it out. The interesting question is never whether an artist is compromised, since all are, but whether the particular shape of the compromise produced something the compromise itself could not have predicted. When it does, we call that the work. When it does not, we call it content, and move on.
+Both horns are real: accept patronage and the work bends toward the patron's world; refuse it and a less visible patron pays instead. Serious artists negotiate it in the work itself—choosing which compromises are generative and which are corrosive, which constraints sharpen the work and which hollow it out. The interesting question is never whether an artist is compromised, since all are, but whether the particular shape of the compromise produced something the compromise itself could not have predicted. When it does, we call that the work. When it does not, we call it content, and move on.
 
 Sources:
 
