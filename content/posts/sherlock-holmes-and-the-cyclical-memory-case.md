@@ -53,7 +53,7 @@ Holmes seized his pipe and began pacing the room. "We reach backward into memory
 
 "You suggest this is… natural?" Moriarty asked, bewildered.
 
-"Entirely natural, though no less extraordinary for that," Holmes replied. "The human mind, like any measuring instrument, has its limitations. Your meticulous record-keeping has allowed you to detect the discrepancy between objective events and subjective recollection."
+"Entirely natural, and extraordinary all the same," Holmes replied. "The human mind, like any measuring instrument, has its limitations. Your meticulous record-keeping has allowed you to detect the discrepancy between objective events and subjective recollection."
 
 That evening, after Moriarty had departed somewhat reassured, if not entirely convinced, I remarked to Holmes that the case seemed unusually philosophical for his tastes.
 

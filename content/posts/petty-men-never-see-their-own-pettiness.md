@@ -12,7 +12,7 @@ He judges himself by his intentions and others by their actions. He remembers ev
 
 The petty man also makes candor costly. Those around him eventually learn that correcting him invites resentment, retaliation, or exhausting argument. People withdraw, withhold their judgments, and offer superficial agreement. The petty man mistakes their silence for vindication.
 
-Some petty men lack self-awareness. Others have just enough to avoid examining themselves too closely. Still others see what they do but not what it amounts to.
+One petty man lacks self-awareness. Another has just enough to avoid examining himself too closely. A third sees what he does but not what it amounts to.
 
 The petty man often creates the conditions he resents: diminished respect, shallow relationships, exclusion, and distrust. Rather than recognizing these as consequences of his character, he takes them as further evidence of others' inadequacy.
 

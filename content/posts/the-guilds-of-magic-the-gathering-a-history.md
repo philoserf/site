@@ -311,7 +311,7 @@ The guilds also created lasting cultural affiliations. Their symbols appeared on
 
 ### Into roleplaying
 
-In November 2018, Wizards carried Ravnica into Dungeons & Dragons with _Guildmasters' Guide to Ravnica_. The book turned the guilds into organizations with character backgrounds, membership, contacts, advancement, and political relationships, proof that the factions could sustain an ongoing roleplaying setting and were more than a set of card themes.
+In November 2018, Wizards carried Ravnica into Dungeons & Dragons with _Guildmasters' Guide to Ravnica_. The book turned the guilds into organizations with character backgrounds, membership, contacts, advancement, and political relationships, proof that the factions could sustain an ongoing roleplaying setting.
 
 Their institutional character suited the adaptation. A character could have a profession, obligations, superiors, patrons, rivals, and conflicting loyalties without facing a world-ending villain. Ravnica could generate stories from the everyday workings of society.
 
@@ -321,13 +321,13 @@ The guilds' core achievement is linking several systems without collapsing them 
 
 The best guilds grow beyond their color pairs. The Orzhov work because institutional stability plus selfish ambition yields something recognizable: a powerful financial and religious oligarchy. The Gruul are interesting because their destructiveness reads as the result of a lost civic purpose. The Simic compel because preservation and improvement genuinely conflict.
 
-The model has limits, though. The first is that factions can harden into stereotypes. Rakdos is reckless, Azorius bureaucratic, Gruul smashes things, Izzet experiments. These identities are instantly clear, but repetition can shrink whole organizations to caricature. The most interesting Ravnican characters are often the ones who defy their guild's habits.
+The model has limits, though. Factions can harden into stereotypes. Rakdos is reckless, Azorius bureaucratic, Gruul smashes things, Izzet experiments. These identities are instantly clear, but repetition can shrink whole organizations to caricature. The most interesting Ravnican characters are often the ones who defy their guild's habits.
 
-The second is that guild identity can constrain mechanical invention. Every return has to meet player expectations. If Golgari means graveyard, a Golgari mechanic that barely touches the graveyard may feel false, however interesting it plays. What makes a setting recognizable can also make it hard to develop.
+Guild identity can also constrain mechanical invention. Every return has to meet player expectations. If Golgari means graveyard, a Golgari mechanic that barely touches the graveyard may feel false, however interesting it plays. What makes a setting recognizable can also make it hard to develop.
 
-The third is that the fictional institutions have sometimes been more interesting than the overarching story. The guilds hold enough political, economic, and social conflict to sustain years of storytelling, yet the game keeps turning to world-threatening conspiracies and invasions. Those plots make spectacle, but they can bury the local institutional conflicts that make Ravnica distinctive.
+The fictional institutions have sometimes been more interesting than the overarching story. The guilds hold enough political, economic, and social conflict to sustain years of storytelling, yet the game keeps turning to world-threatening conspiracies and invasions. Those plots make spectacle, but they can bury the local institutional conflicts that make Ravnica distinctive.
 
-The fourth is that the ten-guild structure can sideline the people who sustain it. If every major story revolves around guild leaders, ordinary Ravnicans become extras in a contest among powerful organizations. That is why the guildless emerging as a political force of their own matters: it challenges the founding assumption that society must be organized through the ten guilds.
+And the ten-guild structure can sideline the people who sustain it. If every major story revolves around guild leaders, ordinary Ravnicans become extras in a contest among powerful organizations. That is why the guildless emerging as a political force of their own matters: it challenges the founding assumption that society must be organized through the ten guilds.
 
 ## Why the guilds endure
 

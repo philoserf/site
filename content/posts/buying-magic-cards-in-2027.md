@@ -4,13 +4,13 @@ description: "Covers which Magic sets and products to buy for constructed, draft
 date: 2027-01-22
 ---
 
-This is what to buy for Constructed and draft, as of January 2027. It covers only Magic's own worlds and leaves out the crossover (Universes Beyond) sets. For the formats themselves, see [Getting started with Magic in 2027 constructed and draft](/posts/getting-started-with-magic-in-2027-constructed-and-draft/).
+This is what to buy for constructed and draft, as of January 2027. It covers only Magic's own worlds and leaves out the crossover (Universes Beyond) sets. For the formats themselves, see [Getting started with Magic in 2027 constructed and draft](/posts/getting-started-with-magic-in-2027-constructed-and-draft/).
 
 ## The short answer
 
 Buy singles to build a constructed deck. Packs are a lottery, and buying the exact cards a decklist needs costs far less than opening packs to find them.
 
-To draft or play sealed, buy Booster Packs, or pay the entry at a store event, where the packs are included. Booster Pack is Wizards' name for the draft pack from Nauctis: The Sunken Realm on; the 2024–2026 sets called theirs Play Boosters. To learn the game, buy the Foundations Beginner Box. Buy Collector Boosters only as collectibles: they hold the same cards in fancier finishes at five times the price.
+To draft or play sealed, buy Booster Packs, or pay the entry at a store event, where the packs are included. Starting with Nauctis: The Sunken Realm, Wizards calls the draft pack a Booster Pack; the 2024–2026 sets called theirs Play Boosters. To learn the game, buy the Foundations Beginner Box. Buy Collector Boosters only as collectibles: they hold the same cards in fancier finishes at five times the price.
 
 ## Which sets to buy
 

@@ -20,6 +20,8 @@ The idea doesn't say this leverage is benign. Influence peddlers, propagandists,
 
 The observation reframes generosity as strategic, not sacrificial, and expertise as inexhaustible rather than scarce. Anyone operating under the assumption that they must hoard what they know to profit from it is playing a finite game with infinite resources—the precise inversion of good strategy.
 
+See also: [Ecclestone and selling what you never owned](/posts/ecclestone-and-selling-what-you-never-owned/)
+
 Sources:
 
 - Lewis Hyde, _The Gift: Creativity and the Artist in the Modern World_ (1983)

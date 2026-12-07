@@ -4,7 +4,7 @@ description: Magic made $1.7 billion in 2025, and its newest Commander decks cos
 date: 2027-03-15
 ---
 
-Magic: The Gathering, which Richard Garfield created and Wizards of the Coast published in 1993, is still one of the most sophisticated competitive games ever made, a rich medium for personal expression, and an increasingly aggressive business. Garfield built it partly to meet the need for a game that was quick to play with minimal equipment and would go over well at conventions, and his main mechanical inspiration was Cosmic Encounter, whose wildly different alien powers showed how exceptions to shared rules could generate variety.
+Magic: The Gathering, which Richard Garfield created and Wizards of the Coast published in 1993, is still one of the most sophisticated competitive games ever made, a rich medium for personal expression, and an increasingly aggressive business. Garfield built it partly as a game quick to play with little equipment, one that would go over well at conventions, and his main mechanical inspiration was Cosmic Encounter, whose wildly different alien powers showed how exceptions to shared rules could generate variety.
 
 Mark Rosewater, Magic's longtime head designer, names Garfield's three founding ideas: the trading card game itself, the color wheel, and the mana system. The first let players build their own playing pieces before sitting down to compete, so paper Magic is two activities wound together: designing a deck from a huge catalog of possibilities, then finding out what that design can do against another person. Together the three still work well.
 

@@ -32,7 +32,7 @@ Local practice could, however, restore what large institutions often neglect: pl
 
 That portability is a strength. It allows communities to survive migration, conquest, and exile. It can also make the immediate landscape seem spiritually incidental: a stage on which the universal drama occurs rather than a participant in it.
 
-Local spirituality would press institutions to rediscover the ground beneath their buildings. A congregation might learn the natural and human history of the land it occupies, mark migrations and seasonal changes alongside its inherited calendar, restore habitat, and understand care for creation as a direct relationship.
+Local spirituality would press institutions to rediscover the ground beneath their buildings. A congregation might learn the natural and human history of the land it occupies, mark migrations and seasonal changes alongside its inherited calendar, restore habitat, and understand care for creation as a direct relationship with that land.
 
 Different traditions could interpret the practice through their own theologies. A Christian might understand the local world as creation rather than divinity. A Jew might connect attention with blessing, sabbath, and stewardship. A Buddhist might stress interdependence and the instability of apparently separate things. A secular participant might remain metaphysically uncommitted while sharing disciplines of observation and care.
 
@@ -52,8 +52,8 @@ The dangers are considerable. Local spiritual identity can become exclusionary, 
 
 Talk of wholeness can also hide injustice. A polluter and a poisoned community belong to one ecosystem, but they do not occupy equal moral positions. An employer and an exploited worker take part in one economy, but unity does not erase responsibility. The distinctions required for justice must survive the spiritual apprehension of connection.
 
-Wholeness is not innocence, equality, or harmony. It contains predation, damage, hierarchy, conflict, and death. A spirituality unable to admit those facts would turn relation into sentiment and mystery into evasion.
+Wholeness promises no innocence, equality, or harmony; it contains predation, damage, hierarchy, conflict, and death. A spirituality unable to admit those facts would turn relation into sentiment and mystery into evasion.
 
 Local practice, institutional religion, and civic life become competitors only when one overreaches: when a church claims complete control over meaning, when the state reduces common life to management, or when local spirituality imagines that attention alone could replace history, law, and durable institutions.
 
-None is sufficient alone. Their proper relation is not merger but mutual correction. Each must stop the others from mistaking its partial way of seeing for the whole from which every distinction was cut.
+None is sufficient alone. Each must stop the others from mistaking its partial way of seeing for the whole from which every distinction was cut.

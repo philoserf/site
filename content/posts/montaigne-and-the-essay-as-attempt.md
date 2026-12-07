@@ -14,4 +14,6 @@ He asked more questions than he answered. His motto, Que sais-je?—what do I kn
 
 What holds it all together is the tone: easy, close, almost conspiratorial. He writes as though he trusts you to follow him even when he is not sure where he is going. That trust, extended across five centuries, still works.
 
+See also: [Montaigne on the art of conversation, paraphrased](/posts/montaigne-on-the-art-of-conversation-paraphrased/)
+
 Next: [Why a summary cannot replace reading a book](/posts/why-a-summary-cannot-replace-reading-a-book/), what the hours are for.

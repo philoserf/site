@@ -8,7 +8,7 @@ In July 1894, dedicating the Ryerson Physical Laboratory at the University of Ch
 
 Michelson wasn't a fool. He was voicing, with confidence, what most people feel as melancholy: arriving after everything has been done, with no bright unknown horizons left—the sense that history's meaningful chapters closed before you entered them. The feeling is easy to share. Every map looks finished, every peak climbed, every ideological war fought. None of that is quite true. Seabed 2030 counts only about 27 percent of the ocean floor as mapped to modern standards. The feeling doesn't wait for a survey.
 
-And it runs deeper than inventory. It's about where you stand in the story—the difference between protagonist and inheritor. Protagonists face unknowns where their choices matter. Inheritors manage existing systems, optimize known processes, refine rather than discover. One creates meaning; the other finds it pre-packaged. Michelson's sixth place of decimals is the inheritor's job description.
+And it runs deeper than inventory. It's about where you stand in the story—the difference between protagonist and inheritor. Protagonists face unknowns where their choices matter. Inheritors manage existing systems, optimize known processes, refine rather than discover. One creates meaning; the other finds it prepackaged. Michelson's sixth place of decimals is the inheritor's job description.
 
 Belatedness breeds nostalgia for eras you never lived and a suspicion that maintenance, however competent, lacks the existential weight of creation. You start to wonder whether you're living as a footnote to someone else's achievement.
 

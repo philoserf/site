@@ -49,3 +49,5 @@ It bears noting that similar experiments on other worlds have progressed differe
 The question before Canopus now is whether to initiate the Terminal Phase—allowing Sol-3's inhabitants to perceive the Wheel—or to maintain the experiment through another cycle. The Committee of Assessment remains divided.
 
 My recommendation, based on three centuries of observation, is to introduce a controlled dissolution of the Wheel. The resultant chaos would be considerable but necessary for evolutionary advancement. A species trapped in cycles of forgetting is of no further use to Canopus.
+
+See also: [Lessing smuggling Sufi teaching into science fiction](/posts/lessing-smuggling-sufi-teaching-into-science-fiction/)

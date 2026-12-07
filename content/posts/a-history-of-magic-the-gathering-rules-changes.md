@@ -13,7 +13,7 @@ Magic's rules have had two overhauls, and they pushed in opposite directions. Cl
 - 1999: Sixth Edition. The framework was thrown out and replaced with the stack, priority, triggered abilities, and the turn structure still used today.
 - 2003–2008: building out. Layers, supertypes, keyword actions, and the planeswalker card type were added on top of the Sixth Edition base.
 - 2009: Magic 2010. Fixes to the places where players' instincts were wrong: combat damage off the stack, no mana burn, and plainer words like "battlefield," "exile," and "cast."
-- 2010–2026: tuning. The legend rule, mulligans, planeswalkers, and combat damage order were simplified, one set at a time.
+- 2010–2026: tuning. The legend rule, mulligans, planeswalkers, and damage assignment order were simplified, one set at a time.
 
 ## The early rules (1993–1994)
 
@@ -35,7 +35,7 @@ Fourth Edition's Pocket Players' Guide was the first attempt to turn those rulin
 The Fifth Edition rules took effect in tournaments on November 1, 1996, when Mirage became legal, months before the Fifth Edition set itself came out in March 1997. They shipped in Mirage starter decks so new players learned them first. Tom Wylie's October 1996 column in _The Duelist_ summed up the aim in its title, "Leaner and Meaner": cut what was confusing, counterintuitive, or a waste of time.
 
 - Play or draw. The player who goes first skips their first draw. This had been an optional tournament rule; Fifth Edition made it standard.
-- Mana sources. Tapping a land for mana, and other abilities that produced mana like interrupts, became "mana sources," which nothing could respond to. You could no longer Rust a Mox: Rust, which countered an artifact's ability, could not stop a Mox from making mana.
+- Mana sources. Tapping a land for mana, and other mana-producing abilities, until then played as interrupts, became "mana sources," which nothing could respond to. You could no longer Rust a Mox: Rust, which countered an artifact's ability, could not stop a Mox from making mana.
 - Mana burn. Mana burn became loss of life rather than damage, so it could not be prevented or redirected.
 - Costs before the colon. Anything could now be a cost: paying life, sacrificing, tapping other permanents. Greed became "{B}, Pay 2 life: Draw a card."
 - The end of the turn. The end phase and the heal-creatures phase merged into a single cleanup, and "at end of turn" effects moved to the very end of the turn.
@@ -77,9 +77,10 @@ The ten years after Sixth Edition added structure without changing the core.
 - Champions of Kamigawa (2004): the Legend creature type became the "legendary" supertype; Walls lost their built-in inability to attack and got the defender keyword; the snow-covered and world supertypes.
 - Saviors of Kamigawa and Ninth Edition (2005): "Enchant creature" type lines gave way to the Aura subtype and the enchant keyword, and the first formal multiplayer rules arrived.
 - Ravnica (2005): hybrid mana and the power-and-toughness sublayers.
-- Time Spiral block (2006–2007): flash and split second; +1/+1 and -1/-1 counters cancel out. Future Sight let power, toughness, and life totals go negative instead of counting as zero.
+- Time Spiral block (2006–2007): flash and split second. Future Sight let power, toughness, and life totals go negative instead of counting as zero.
 - Tenth Edition (2007): the first update bulletin explaining changes in advance, and a free first mulligan in every multiplayer game.
 - Lorwyn (2007): the planeswalker card type and the Grand Creature Type Update, which changed the types of 1,197 cards and removed oddities like "Lady-of-Proper-Etiquette."
+- Shadowmoor (2008): +1/+1 and -1/-1 counters cancel out.
 
 ## Magic 2010 (2009): fixing intuition
 
@@ -142,6 +143,6 @@ Competitive players' first reaction was mixed to negative. They felt removing da
 
 ## What the two overhauls share
 
-Sixth Edition and Magic 2010 came ten years apart and pushed in opposite directions. Sixth Edition added machinery—the stack, priority, damage on the stack—to replace a pile of special cases with one system. Magic 2010 removed machinery that the system made possible but players did not expect. Both faced the same charge of "dumbing down," and both answered it the same way: the skill should be in the cards and the play, not in memorizing the rules. Since Magic 2010, the pattern has held: when players' first instinct keeps being wrong, the rule changes. The 2024 removal of damage assignment order is the latest step on that line, undoing part of Magic 2010 itself.
+Sixth Edition added machinery—the stack, priority, damage on the stack—to replace a pile of special cases with one system. Magic 2010 removed machinery that the system made possible but players did not expect. Both faced the same charge of "dumbing down," and both answered it the same way: the skill should be in the cards and the play, not in memorizing the rules. Since Magic 2010, the pattern has held: when players' first instinct keeps being wrong, the rule changes. The 2024 removal of damage assignment order is the latest step on that line, undoing part of Magic 2010 itself.
 
 Sources: [Wizards of the Coast, Bill Rose, Dear Magic Player Community (January 15, 1999)](https://web.archive.org/web/19991129041419/http://www.wizards.com/magic/advanced/6e/6E_Letter.asp), [Wizards of the Coast, Aaron Forsythe and Mark Gottlieb, Rules Changes (June 10, 2009)](https://magic.wizards.com/en/news/feature/rules-changes-2009-06-10), [Wizards of the Coast, Foundations Update Bulletin](https://magic.wizards.com/en/news/announcements/foundations-update-bulletin), [Academy Ruins, Comprehensive Rules archive and diffs](https://academyruins.com), [MTG Wiki, Comprehensive Rules/Changes](https://mtg.wiki/page/Comprehensive_Rules/Changes), [MTG Wiki, Comprehensive Rules](https://mtg.wiki/page/Comprehensive_Rules), [MTG Wiki, Fourth Edition/Rules changes](https://mtg.wiki/page/Fourth_Edition/Rules_changes), [MTG Wiki, Fifth Edition/Rules changes](https://mtg.wiki/page/Fifth_Edition/Rules_changes), [MTG Wiki, Sixth Edition/Rules changes](https://mtg.wiki/page/Sixth_Edition/Rules_changes), [MTG Wiki, Magic 2010](https://mtg.wiki/page/Magic_2010), [Wizards of the Coast, Mark Gottlieb, Grand Creature Type Update (September 26, 2007)](https://magic.wizards.com/en/news/feature/grand-creature-type-update-2007-09-26), [MTG Wiki, Mulligan](https://mtg.wiki/page/Mulligan), [MTG Wiki, Mana burn](https://mtg.wiki/page/Mana_burn), [Wikipedia, Magic: The Gathering core sets, 1993–2007](https://en.wikipedia.org/wiki/Magic:_The_Gathering_core_sets,_1993%E2%80%932007), [Usenet, Magic: The Gathering Rules FAQ v5.10](http://www.faqs.org/faqs/games/magic-t-g/rules/part2/)

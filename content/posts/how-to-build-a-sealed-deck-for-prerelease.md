@@ -8,7 +8,7 @@ Every prerelease plays sealed: you build a deck from the packs you open. Sealed 
 
 ## The shape of sealed
 
-Each player opens six Booster Packs, 84 cards in all, and builds a deck of at least 40 cards from them, adding as many basic lands as you like. The Prerelease Pack adds a foil rare or mythic rare. The rest of the pool is your sideboard, and you may swap between games.
+You open six Booster Packs, 84 cards in all, and build a deck of at least 40 cards from them, adding as many basic lands as you like. The Prerelease Pack adds a foil rare or mythic rare. The rest of the pool is your sideboard, and you may swap between games.
 
 ## How sealed differs from draft
 
