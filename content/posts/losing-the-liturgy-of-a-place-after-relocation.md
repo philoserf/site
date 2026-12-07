@@ -29,7 +29,7 @@ Because that's what it was. Daily attention to a place is a liturgy. The garden 
 
 The new yard was Bermuda grass over compacted fill dirt. I pressed my thumb into it and it resisted like a grudge. There was nothing underneath. No clay, no earthworms threading through the dark like slow rumors, no mycelium tying the roots together in a silent conspiracy. Just fill. Just dead substrate. I could plant in it the way I could write a poem in a language I didn't speak: technically, with effort, and knowing the result would lack whatever makes living things alive.
 
-The resistance lasted months. I kept the old clock running in the new place, kept watching for signals that weren't there, kept parsing a grammar that this landscape didn't speak. The light here was wrong—not wrong, different, but the body doesn't distinguish between different and wrong. It only knows this is not the pattern. I found myself correcting the new place in my mind, as if it were a student making errors. The sun shouldn't set there. The wind shouldn't come from that direction. February shouldn't feel like this. The arrogance was staggering. I was a guest insisting the host rearrange the furniture.
+The resistance lasted months. I kept the old clock running in the new place, kept watching for signals that weren't there, kept parsing a grammar that this landscape didn't speak. The light here was wrong—not wrong, different, but the body doesn't distinguish between different and wrong. It only knows this is not the pattern. I found myself correcting the new place in my mind, as if it were a student making errors. The sun shouldn't set there. The wind shouldn't come from that direction. February shouldn't feel like this. I was a guest insisting the host rearrange the furniture.
 
 I recognized it and couldn't stop.
 
@@ -37,7 +37,7 @@ Deep attachment to place makes a person a fundamentalist. I'd developed a theolo
 
 Conversion came not as a decision but as an erosion.
 
-April. Something bloomed in the neighbor's yard that I couldn't identify. White flowers, small, in clusters, with a fragrance like clove and honey. I didn't know the name. I didn't know when it bloomed or how long the bloom lasted or what it meant about the weeks to come. I knew nothing about it. And something in that blankness—that absolute ignorance—cracked the theology open. Because I remembered this feeling. This was how the old place started. Not with knowledge but with not-knowing. Not with the liturgy but with the silence before it—staring at a world that hadn't yet become legible.
+April. Something bloomed in the neighbor's yard that I couldn't identify. White flowers, small, in clusters, with a fragrance like clove and honey. I didn't know the name. I didn't know when it bloomed or how long the bloom lasted or what it meant about the weeks to come. I knew nothing about it. And something in that blankness—that absolute ignorance—cracked the theology open. Because I remembered this feeling. This was how the old place started. It started with not-knowing, with the silence before the liturgy—staring at a world that hadn't yet become legible.
 
 I'd forgotten that the beginning of all devotion is bewilderment.
 
@@ -55,8 +55,8 @@ I planted comfrey in the northeast corner of the new garden. The soil was wrong 
 
 The comfrey grew. It always does. It doesn't care where it is. It only cares that someone put it in the ground and meant it.
 
-The moral, if there is one: the pagan instinct—the one that says this hill is sacred, this spring is holy, this tree is the axis of the world—is both the deepest truth and the deepest trap. It is true that a place can become sacred through attention. It is a trap to believe that only one place can. The sacred is not in the landscape. It is in the looking.
+The pagan instinct—the one that says this hill is sacred, this spring is holy, this tree is the axis of the world—is both the deepest truth and the deepest trap. It is true that a place can become sacred through attention. It is a trap to believe that only one place can. The sacred is not in the landscape. It is in the looking.
 
-Travel breaks the gaze. Displacement severs the thread. And we can spend years trying to re-tie it to the old post, feeding the knot with memory and grief, keeping the wound open as proof of devotion.
+Travel breaks the gaze. Displacement severs the thread. And we can spend years trying to retie it to the old post, feeding the knot with memory and grief, keeping the wound open as proof of devotion.
 
 Or we can turn around. Look at the ground we're standing on. Kneel, and learn its name.

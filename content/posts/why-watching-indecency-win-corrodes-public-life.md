@@ -12,6 +12,6 @@ Three things hurt: the act, the audience forced to watch, and the success that p
 
 Watching corrodes you. Watching without acting breeds complicity, yet acting too soon risks becoming what you oppose. The exhaustion is deliberate. Flood the zone with enough shamelessness and people stop noticing, stop expecting better, stop believing better is possible. Outrage becomes performance because no one can sustain genuine outrage at industrial scale.
 
-Republics have fallen when citizens chose strong leaders over decent ones, when spectacle replaced competence, when the look of strength mattered more than actual strength. Normalize transgression, attack accountability, redefine virtue as weakness, celebrate dominance over service.
+Republics have fallen when citizens chose strong leaders over decent ones, when spectacle replaced competence, when the look of strength mattered more than actual strength. The pattern repeats: normalize transgression, attack accountability, redefine virtue as weakness, celebrate dominance over service.
 
-The question is not whether indecency sometimes wins—it always has—but whether it wins permanently through silence or exhaustion. Document what happens. Build alternative institutions. Guard decency where you live. This is the moment before we choose capitulation or resistance. That triumph is temporary—unless we decide otherwise.
+The question is not whether indecency sometimes wins—it always has—but whether it wins permanently through silence or exhaustion. Document what happens. Build alternative institutions. Guard decency where you live. This is the moment before we choose capitulation or resistance. Indecency's triumph is temporary unless we let it last.

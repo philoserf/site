@@ -12,7 +12,7 @@ Epistemically: The speaker has absorbed one of two beliefs: institutional captur
 
 Socially: Broadcasting this as obvious truth normalizes it. The claim shifts public discourse by treating authoritarian consolidation as settled rather than contested.
 
-Practically: When elites treat democratic failure as foregone, it becomes self-fulfilling. Capital flight, institutional abandonment, strategic withdrawal by those with resources to leave—all accelerate the collapse they predict.
+Practically: When elites treat democratic failure as a foregone conclusion, the belief fulfills itself. Capital flight, institutional abandonment, strategic withdrawal by those with resources to leave—all accelerate the collapse they predict.
 
 The speaker's wealth compounds the problem. Those with means can shield themselves from institutional failure. The prediction costs them nothing to voice. It harms everyone without exit options.
 

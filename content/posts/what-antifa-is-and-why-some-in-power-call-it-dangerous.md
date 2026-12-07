@@ -6,6 +6,6 @@ date: 2026-06-06
 
 What is this Antifa that some in power see as dangerous?
 
-An anti-fascist, anti-racist, pro-worker community defense organization committed to active resistance to the corrosive and destructive social effects of white supremacy, sexism, bigotry, and economic exploitation.
+An anti-fascist, anti-racist, pro-worker community defense movement committed to active resistance to the corrosive and destructive social effects of white supremacy, sexism, bigotry, and economic exploitation.
 
 Hmm?

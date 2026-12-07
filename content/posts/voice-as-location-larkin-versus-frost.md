@@ -4,13 +4,13 @@ description: Larkin can simply state that man hands on misery to man. Frost can'
 date: 2026-02-26
 ---
 
-Larkin's voice is post-war British, library-dwelling, no-bullshit about the genteel lies. The profanity isn't decoration—it's class, period, and philosophical stance all at once. He can say "they fuck you up" because his cultural location authorizes that rupture of decorum.
+Larkin's voice is postwar British, library-dwelling, no-bullshit about the genteel lies. The profanity isn't decoration—it's class, period, and philosophical stance all at once. He can say "they fuck you up" because his cultural location authorizes that rupture of decorum.
 
 Frost is New England soil, Puritan inheritance, the stoic who shows you the wall and lets you understand what it cost to build. His authority comes from being there—the farm, the woods, the specific regional experience made universal through image. He can't assert "man hands on misery to man" because his contract with the reader demands earned wisdom through witnessed detail.
 
 Voice isn't style applied to content. It's the ground the poem stands on—who speaks, from where, having seen what, authorized by which tradition and which rupture of tradition.
 
-Larkin can deliver cosmic bleakness in twelve lines because his voice already is cosmically bleak British librarian. Frost needs the snow, the neighbor, the wall, the specific failure that implies the pattern. Different epistemologies: Larkin deduces from bitter clarity; Frost induces from accumulated particulars.
+Larkin can deliver cosmic bleakness in twelve lines because his voice already belongs to a bleak British librarian. Frost needs the snow, the neighbor, the wall, the specific failure that implies the pattern. Different epistemologies: Larkin deduces from bitter clarity; Frost induces from accumulated particulars.
 
 Take a fragmented poem about dopamine, all broken lines and symbols. You can't port it into successful verse without establishing who speaks and why we should listen. Its typography tries to generate authority. But voice comes from location, history, presence—the thing itself, not the formatting of the announcement.
 

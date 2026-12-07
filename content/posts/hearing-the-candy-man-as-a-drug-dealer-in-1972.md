@@ -12,10 +12,10 @@ This wasn't childhood cynicism or precocious rebellion. It was what came of grow
 
 So when Sammy Davis Jr.—sequins and swing, that sly theatrical tone—crooned, "Who can take a sunrise, sprinkle it with dew…", I didn't hear a candy shop. I heard a dealer. And when he sang, "The Candy Man makes everything he bakes satisfying and delicious," I thought: that's exactly how you'd sell it.
 
-It made sense to me. "Candyman" had long carried a double meaning. The song was written for the 1971 film Willy Wonka & the Chocolate Factory, sugar and childlike wonder. Stripped of that context, Davis's chart-topping cover landed in a culture already fluent in euphemism, where candy could be code.
+It made sense to me. "Candyman" had long carried a double meaning. The song was written for the 1971 film _Willy Wonka & the Chocolate Factory_, sugar and childlike wonder. Stripped of that context, Davis's chart-topping cover landed in a culture already fluent in euphemism, where candy could be code.
 
 I never asked an adult what the song meant. The world offered clues more than answers, and if you paid attention to tone and undercurrent, you could decode it on your own. That early misreading—drug slang in a show tune—wasn't wrong, exactly. It was one more layer in a society where meaning was slippery, and where kids like me were learning to read it as we went.
 
-Maybe that was the real trick of the song: bright and sugary on the surface, darker and more knowing underneath.
+That was the real trick of the song: bright and sugary on the surface, darker and more knowing underneath.
 
 Just like the time it came from.

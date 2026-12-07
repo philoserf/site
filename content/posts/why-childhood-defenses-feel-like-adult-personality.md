@@ -4,9 +4,9 @@ description: A child in a chaotic home learns that constant watchfulness keeps d
 date: 2026-07-29
 ---
 
-The dysfunctions and idiosyncrasies of childhood became the self-evident norms of adulthood.
+The dysfunctions and idiosyncrasies of childhood become the self-evident norms of adulthood.
 
-Children do not judge the worlds into which they are born. They adapt to them. A child in a house where conflict is avoided may learn that disagreement threatens love. A child in a chaotic home may learn that constant watchfulness keeps danger at bay. These responses are not defects. They are intelligent solutions to the conditions at hand.
+Children do not judge the worlds into which they are born. They adapt to them. A child in a house where conflict is avoided may learn that disagreement threatens love. A child in a chaotic home may learn that constant watchfulness keeps danger at bay. These responses are intelligent solutions to the conditions at hand.
 
 The trouble begins when the conditions change and the solutions remain. What once brought safety comes to feel like personality: I am easygoing; I notice everything; I do not need anyone; I must always be useful. The adult experiences an old defense not as a response but as the self.
 

@@ -8,4 +8,4 @@ We know the least about that which we do the most. This is the automation parado
 
 That unawareness creates blind spots. We study weekend hobbies more than weekday workflows, weigh vacation meals more than breakfast habits, debug stray code more than daily assumptions.
 
-The fix is simple: examine the automatic on purpose. Pick one thing you do constantly and look at it as if you had never done it before.
+Examine the automatic on purpose. Pick one thing you do constantly and look at it as if you had never done it before.

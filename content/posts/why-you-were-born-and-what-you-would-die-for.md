@@ -14,6 +14,6 @@ The second question—what you are willing to die for—tests stated values agai
 
 These questions have to answer to each other. If you construct your purpose (since none came given), then what you're willing to die for should align with that constructed purpose. Dying for something unrelated to why you live suggests either incomplete self-knowledge or compartmentalized values. The person who says they live for their children but would die for national prestige owes an explanation.
 
-Most people discover what matters most in crisis—the moment when trade-offs become non-negotiable. You learn you would die for your child not by philosophical reasoning but by the immediate, unreflective impulse when they're threatened. What you would die for reveals what you should have been living for all along.
+Most people discover what matters most in crisis—the moment a trade-off can no longer be put off. You learn you would die for your child not by philosophical reasoning but by the immediate, unreflective impulse when they're threatened. What you would die for reveals what you should have been living for all along.
 
 You didn't choose to be born. You can choose what you'll defend with your life.

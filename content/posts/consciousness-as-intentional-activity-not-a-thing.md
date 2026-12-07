@@ -16,7 +16,7 @@ Reports from advanced meditation and certain neurological states describe awaren
 
 Denying consciousness as such risks eliminating what we are trying to explain. If consciousness is only "being conscious of something," what makes this relation experiential rather than mechanical? The hard problem turns on exactly this: why experience at all, not just information processing? A purely relational account redescribes the phenomenon without explaining it.
 
-The proposition is right to reject reifying consciousness, but incomplete. Consciousness is activity, stance, openness toward something—never a substance. Speaking of "consciousness itself" misleads. Yet the capacity behind being-conscious-of cannot be dismissed. Consciousness may not be a thing, but neither is it exhausted by its objects.
+The proposition is right to reject reifying consciousness, but incomplete. Consciousness is activity, stance, openness toward something. Speaking of "consciousness itself" misleads. Yet the capacity behind being-conscious-of cannot be dismissed. Consciousness is not a thing, but neither is it exhausted by its objects.
 
 Next: [Agency without a self or free will](/posts/agency-without-a-self-or-free-will/), what's left to act.
 

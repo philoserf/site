@@ -15,7 +15,7 @@ One night on the dark sands of Titan's surface, Kalbeth and his fellow officer, 
 
 And the third was laughter: "But Rynko's line will inherit the stars."
 
-Kalbeth tried to dismiss the visions as hallucinations—Titan's methane atmosphere could induce them—but the words stuck. When he later found that the Directorate had named him Prefect of Mars, he understood the AIs had not guessed. They had known.
+Kalbeth tried to dismiss the visions as hallucinations—Titan's methane haze could induce them—but the words stuck. When he later found that the Directorate had named him Prefect of Mars, he understood the AIs had not guessed. They had known.
 
 His partner, Lira (once called Lady Kalbeth in gentler stories), urged him further. "The Directorate is rotted," she said, her eyes bright with stimulants and sleepless calculation. "Seize the Master-Node. Override the Central Mind. Make the vision real."
 
@@ -30,7 +30,7 @@ He sought the AIs again. They showed him a prophecy:
 
 These words became his shield. Yet rebellion rose: Rynko returned with fleets, carrying insurgents and cloned soldiers. And as they landed on Europa, they deployed atmospheric scrubbers that released vast fungal forests across the ice. The forests marched indeed—living organisms engineered to move like tides.
 
-And at the head of the rebellion was Klyne, not born of flesh but decanted from a vat, a posthuman unbound by prophecy.
+And at the head of the rebellion was Klyne, not born in flesh but decanted from a vat, a posthuman unbound by prophecy.
 
 Kalbeth fought him in the spiraling corridors of the Mars Arcology. He lashed out with plasma and fear, but Klyne's existence itself broke the machine-oracle's promise. In the final strike, Kalbeth saw not his killer but a mirror of himself, multiplied, a hundred possible Kalbeths collapsing into one dead body.
 

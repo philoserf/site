@@ -14,7 +14,7 @@ Then the system promotes a few of the policed to do the policing openly. The ove
 
 Time does the rest. When parents, neighbors, and peers all say "that's just how it is," the structure stops looking like oppression and starts looking like reality. The best prison is one whose inmates keep the walls up because they have forgotten the walls were built.
 
-The group also grows a vocabulary for anyone who tests the boundary: uppity, too good for us, forgot where you came from. This is not spite. Where the one who stands up gets knocked down and takes others with him, holding people in line is how you keep them alive. From outside it looks like betrayal. From inside it feels like love.
+The group also grows a vocabulary for anyone who tests the boundary: uppity, too good for us, forgot where you came from. Where the one who stands up gets knocked down and takes others with him, holding people in line is how you keep them alive. From outside it looks like betrayal. From inside it feels like love.
 
 That is what makes the arrangement so hard to break. It no longer needs the people who built it; they can leave and it runs. The first fight is not with distant power but with your own community, which wants you safe and therefore quiet.
 

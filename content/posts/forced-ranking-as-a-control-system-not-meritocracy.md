@@ -10,7 +10,7 @@ I coordinated a quiet rebellion. Everyone ranked the person after them as first,
 
 There was trouble—the mechanism had been exposed as fragile—and there was recognition, because organizing that outcome took influence, trust, and coordination under stress. The institution couldn't ignore either fact. The challenge itself showed the leadership traits the system claimed to measure.
 
-That moment confirmed what the experience already suggested. The peer ranking was never about finding the best performer. It was about enforcing norms, testing whether we obeyed the process, and protecting the evaluation's authority. The ranking mattered less than that it could not be collectively questioned. Individual dissent could be absorbed; coordinated dissent became a governance problem.
+That moment confirmed what the experience already suggested. The peer ranking was never about finding the best performer. It was about enforcing norms, testing whether we obeyed the process, and protecting the evaluation's authority. The ranking itself mattered less than the rule that no one could question it together. Individual dissent could be absorbed; coordinated dissent became a governance problem.
 
 Forced ranking systems in corporate life are justified as tools for differentiation, meritocracy, or accountability. They function as control systems. They demand visible hierarchy, discourage shared judgment, and punish coordination that bypasses management—even when that coordination improves truthfulness. Organizations may privately note who can lead, but they will openly discipline anyone who shows the system can be gamed.
 

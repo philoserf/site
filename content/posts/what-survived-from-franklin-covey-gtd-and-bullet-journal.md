@@ -14,8 +14,6 @@ Getting Things Done arrived when the volume had outgrown any single planner. Fou
 
 The Bullet Journal came last. From it I kept rapid logging, migration, and collections for specific ongoing focuses. Migration is the one I would defend hardest: rewriting an unfinished task by hand, week after week, forces the question of whether it still deserves the effort, and most tasks lose that argument. What I cut was the rest of the scaffolding—the future log, the monthly spreads, the index. Digital tools handle that structure better, and the index is search with extra steps.
 
-What remained from each was a forcing function, not a filing method.
-
 A values and roles document, reviewed quarterly, sets the terms. Everything goes into one inbox, daily. Each item gets sorted into a next action, a project, or reference, in bullet shorthand. Once a week the projects get reviewed, and anything unfinished gets migrated by hand—rewritten, not carried forward automatically, so that the rewriting itself asks whether the task has earned another week. Collections hold the few focuses that need their own space.
 
 The values layer keeps me from mistaking motion for work. Capture empties my mind onto the page so I stop rehearsing tasks instead of doing them. The next-action rule leaves nowhere for a vague intention to hide. Migration keeps the list from swelling into something I'd rather not open. What survived from each system was never the apparatus. It was the one honest question each system had asked, stripped of everything built around it.

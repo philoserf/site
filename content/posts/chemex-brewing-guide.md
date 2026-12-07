@@ -19,7 +19,7 @@ date: 2025-04-30
    - 0:45 - Pour to 200g total, spiral from center
    - 1:30 - Pour to 340g total, spiral from center
    - 2:15 - Final pour to 480g total
-5. Drawdown: Allow complete drawdown, should finish around 3:45-4:15 total.
+5. Drawdown: Allow complete drawdown; it should finish around 3:45–4:15 total.
 
 ## Adjustments
 

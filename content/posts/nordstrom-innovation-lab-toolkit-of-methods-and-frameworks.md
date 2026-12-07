@@ -41,7 +41,7 @@ date: 2025-10-18
 - Design Thinking - empathize, define, ideate, prototype, test
 - Kaizen - continuous incremental improvement
 - Kanban - visualize flow, limit WIP
-- Triz - 40 inventive principles
+- TRIZ - 40 inventive principles
 - Systematic Inventive Thinking - structured creativity
 - Synectics - analogy-based solving
 
@@ -84,10 +84,10 @@ date: 2025-10-18
 
 ### Reading
 
-Methodology: Lean Startup (Ries), Small Bets (Sims), Sprint (Knapp), Continuous Discovery Habits (Torres)  
+Methodology: Lean Startup (Ries), Little Bets (Sims), Sprint (Knapp), Continuous Discovery Habits (Torres)  
 Innovation: The Innovator's Dilemma (Christensen), The Innovator's DNA (Dyer)  
 Culture: Orbiting the Giant Hairball (MacKenzie), The Toyota Way (Liker)  
-Practice: GameStorming (Gray), Making Work Visible (Benson)  
+Practice: Gamestorming (Gray), Making Work Visible (DeGrandis)  
 Personal: StrengthsFinder (Rath)
 
 ## Additions

@@ -6,7 +6,7 @@ date: 2026-06-03
 
 "You are, unfortunately, embedded in your thinking" is more unsettling than it first appears.
 
-On first read, it describes a common cognitive trap: someone so fused with their own mental models that they can't see past them. "Embedded" does real work here. It's not "stuck in" or "limited by," which imply a container you might climb out of. To be embedded is to be structurally integrated—the way a fossil sits in rock, the way a journalist travels inside a military unit. The thing and its matrix have become functionally inseparable. Your thinking isn't something you do; it's something you're part of.
+On first read, it describes a common cognitive trap: someone so fused with their own mental models that they can't see past them. "Embedded" does real work here. It's not "stuck in" or "limited by," which imply a container you might climb out of. To be embedded is to be structurally integrated—the way a fossil sits in rock, the way a journalist travels inside a military unit. The thing and its matrix have become functionally inseparable.
 
 The comma-bracketed "unfortunately" is devastating. It performs sympathy and diagnosis at once. I see the problem, it says, and I also see that you almost certainly can't fix it. That's the posture of a doctor delivering a prognosis, not a coach offering a correction. If the speaker thought extraction were easy, "unfortunately" would be the wrong word—you'd say "notice that" or "be aware that" instead. The adverb forecloses optimism.
 

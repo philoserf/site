@@ -14,7 +14,7 @@ Repeated failure teaches restraint. After enough thoughts die on contact, the cu
 
 The division is less clean than any of this suggests. Curiosity is not an organ some possess and others lack. A person may be curious about engines and incurious about politics, alive to other people and dead to art, adventurous at twenty and closed at fifty. Curiosity can lie dormant until someone supplies the right subject or the right permission. Someone who seems incurious may be tired, or accustomed to company in which questions are punished. But dormant curiosity offers no companionship while it sleeps, and a closed response is closed whatever produced it. Explanation can soften judgment without repairing the encounter.
 
-One might expect curiosity to dissolve its own difficulty. A mind able to wonder about anything should be able to wonder why another mind has stopped wondering. But curiosity is an appetite, and appetites are not fed by watching. One can study another person's reserve and silences without receiving the reciprocity one sought. Observation is not companionship. Understanding why a door is closed does not make it open.
+One might expect curiosity to dissolve its own difficulty. A mind able to wonder about anything should be able to wonder why another mind has stopped wondering. But curiosity is an appetite, and appetites are not fed by watching. One can study another person's reserve and silences without receiving the reciprocity one sought. Understanding why a door is closed does not make it open.
 
 None of this makes the curious admirable. They want what everyone wants and ask for it in a form most people do not recognize. The ache is not in having interests others lack, but in finding that attention travels outward without returning.
 
