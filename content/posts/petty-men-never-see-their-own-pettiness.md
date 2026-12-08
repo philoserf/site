@@ -1,7 +1,7 @@
 ---
 title: Petty men never see their own pettiness
 description: What others see as vindictiveness, the petty man calls justice; what they see as envy, he calls discernment. Everyone sees the pattern but him. Why doesn't anyone tell him?
-date: 2027-02-12
+date: 2027-01-22
 ---
 
 Petty men experience their behavior from the inside, where every act has a justification. Everyone else experiences it from the outside, where a pattern becomes visible.

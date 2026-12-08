@@ -1,7 +1,7 @@
 ---
 title: Conversations with Claude revive polymath-style thinking
 description: In the old coffeehouses, a question about metallurgy could wander into philosophy. Then knowledge was filed into separate drawers. What happens when your conversation partner ignores the drawers?
-date: 2027-02-19
+date: 2027-01-27
 ---
 
 {{< callout note >}}

@@ -1,7 +1,7 @@
 ---
 title: The meaning of doors
 description: A door is where we make a wall change its mind. Most doors have no lock, yet a closed one stops nearly everyone. What holds it shut?
-date: 2027-02-03
+date: 2027-01-18
 ---
 
 A door is where we make a wall change its mind.

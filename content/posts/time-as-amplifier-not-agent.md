@@ -1,7 +1,7 @@
 ---
 title: Time as amplifier, not agent
 description: Wounds close, wine deepens, and grief turns survivable; the saying goes that time does the work. Yet the untreated cancer and the unwritten manuscript run on the same clock. So what is time doing?
-date: 2027-02-01
+date: 2027-01-15
 ---
 
 The proposition that time does a lot of work has force. Erosion grinds mountains into plains; wounds close while we sleep; grief, which on the day of loss feels permanent, becomes by some quiet arithmetic survivable. Wine deepens in the barrel, capital compounds in the account, children grow through nights when no one is paying attention. Science, Planck observed, advances one funeral at a time—opinions that argument cannot dislodge are eventually carried off by mortality. Noticing this is a kind of wisdom, because much of human anxiety consists in trying to force outcomes that would arrive on their own if left undisturbed.
