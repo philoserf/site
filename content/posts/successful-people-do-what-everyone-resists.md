@@ -1,7 +1,7 @@
 ---
 title: Successful people do what everyone resists
 description: "Everyone resists the same tasks: the hard conversation, the cold call, the revision of work that already feels good enough. People suffer willingly for other things. What makes these different, and who does them anyway?"
-date: 2027-02-17
+date: 2027-01-25
 ---
 
 Everyone resists the same things: uncomfortable actions that yield delayed rewards. Successful people hate these tasks too. They do them anyway.

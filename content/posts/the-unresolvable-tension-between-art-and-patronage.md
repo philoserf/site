@@ -1,7 +1,7 @@
 ---
 title: The unresolvable tension between art and patronage
 description: The trust fund is a patron. Tenure is a patron. The spouse with the steady job is a patron. If every artist answers to someone, what separates the work from content?
-date: 2027-02-05
+date: 2027-01-20
 ---
 
 Patronage is older than the market and more intimate than censorship: art requires resources, resources come from somewhere, and wherever they come from leaves fingerprints on the work. Every painter needs pigment, every composer needs time not spent growing food, every novelist needs a room. The romantic fiction is that the artist stands alone with the vision; the material fact is that someone, always, is footing the bill, and that someone has preferences, pieties, and a sense of what the money is for. Between that someone and the work lies a tension no arrangement resolves.
