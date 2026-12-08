@@ -2,7 +2,7 @@
 
 ## What the system is for
 
-This repository publishes a private writing practice on a schedule. The author writes in an Obsidian vault. When a piece is finished, it is given a future `date` on the author's Monday–Wednesday–Friday calendar. A publisher plugin (`obsidian-publisher`) delivers it here by pull request, often weeks early. The site keeps it hidden until its date, then releases it. Alongside those pieces are a few pages about the author (About, Now, Uses, two reading lists) that the author edits here directly, and one block of identity data in `hugo.yaml` that every public file draws on.
+This repository publishes a private writing practice on a schedule. The author writes in an Obsidian vault. When a piece is finished, it is given a future `date` on the author's Monday–Wednesday–Friday calendar. A publish script in the vault (`publish.py`, which replaced the `obsidian-publisher` plugin on 2026-12-08) delivers it here by pull request, often weeks early. The site keeps it hidden until its date, then releases it. Alongside those pieces are a few pages about the author (About, Now, Uses, two reading lists) that the author edits here directly, and one block of identity data in `hugo.yaml` that every public file draws on.
 
 So the domain has five things in it, and the code maps onto them closely:
 
@@ -10,7 +10,7 @@ So the domain has five things in it, and the code maps onto them closely:
 - **Structural pages.** `content/*.md`, edited here by hand.
 - **The author's identity.** `hugo.yaml` `params`.
 - **The release calendar.** Each post's `date`, together with the time of the most recent build.
-- **The publisher.** It appears only as the commits it leaves: "Publish: …" and "Batch Publish: N notes", each a squash-merged PR, since `main` accepts nothing else.
+- **The publisher.** It appears only as the commits it leaves: "Publish N notes from the vault" (the plugin's were "Publish: …" and "Batch Publish: N notes"), each a squash-merged PR, since `main` accepts nothing else.
 
 The site has no editorial layer, no taxonomy, no comments, no analytics, and no script in the default page. Most of what makes it distinctive is what it declines to do.
 
@@ -31,7 +31,7 @@ Dates under the queue need care. `enableGitInfo` with `frontmatter.lastmod: [las
 
 ## Two owners, one directory each
 
-The publisher writes `content/posts/`. A person writes everything else. That split is the system's main boundary, and it is an odd one, because the publisher can only add and change files. It has no delete path.
+The publisher writes `content/posts/`. A person writes everything else. That split is the system's main boundary. The publisher makes `content/posts/` match the vault's published notes, and it deletes a post only when run with `--delete`, so a removal is always deliberate.
 
 Consequences:
 
@@ -39,7 +39,7 @@ Consequences:
 - **A post's identity is its filename**, and the filename is the slug of the note's title. Renaming a note publishes a second file under the new slug and leaves the old one in place. #862 removed 167 such orphans in one pass. Once an orphan is deleted, its URL returns 404. No redirect is possible, because the vault's publisher settings strip `aliases`. This holds even though the publisher's own README advises adding the old URL to `aliases` before republishing.
 - **Hand edits to a post do not last.** The next batch publish rewrites every selected note, and git records the vault's version over the edit.
 
-What a post contains is decided by a denylist that no repository tracks: `strippedFrontmatterFields` in the vault's `.obsidian/plugins/publisher/data.json`. It currently removes `status`, `lastmod`, `cssclass`, `cssclasses`, `created`, `modified`, `tags`, `strength` and `aliases`. Every post arrives with `title`, `description` and `date`, and three add `math: true`. The publisher hard-requires only `title` and `date`. So the site's tolerance of missing fields is still the interface, not habit. `description.html` falls back from `.Description` to `.Summary` to `params.description`, and every date use is guarded with `.IsZero`. The publisher can change what it sends without asking. No post currently uses that tolerance, since all 188 have a description. Keep it anyway: it is what lets the publisher change without coordinating with this repo.
+What a post contains is decided by a denylist that this repository does not track: `STRIPPED` in the vault's `.scripts/publish.py`. It currently removes `status`, `lastmod`, `cssclass`, `cssclasses`, `created`, `modified`, `tags`, `strength`, `aliases`, `kind`, `needs` and `site`. Every post arrives with `title`, `description` and `date`, and three add `math: true`. The publisher hard-requires only `title` and `date`. So the site's tolerance of missing fields is still the interface, not habit. `description.html` falls back from `.Description` to `.Summary` to `params.description`, and every date use is guarded with `.IsZero`. The publisher can change what it sends without asking. No post currently uses that tolerance, since all 188 have a description. Keep it anyway: it is what lets the publisher change without coordinating with this repo.
 
 Structural pages are the opposite case. They carry a hand-set `lastmod`, and four opt into an "Updated" line with `showUpdated: true`, so editing one means bumping its `lastmod`. They are also the only pages that can carry `aliases`. `/posts/now/` and the two `/posts/books-i-…/` aliases preserve URLs from when those pages were posts, before #862 moved them. The two archetypes encode the split: `default.md` sets `lastmod` alone, `posts.md` sets `date` alone. But `archetypes/posts.md` is not how posts arrive, and `task new:post` writes into the directory the publisher owns. The asymmetry now states the model. The mechanism that enforces it is the publisher's strip list together with the `lastmod` chain in `hugo.yaml`.
 
@@ -68,13 +68,13 @@ There is one definition of the build: `wrangler.jsonc`'s `build.command`. `task 
 
 ## Contract templates and conditional assets
 
-`layouts/shortcodes/callout.html` and `mermaid.html` are identical to the reference copies in `obsidian-publisher/hugo-shortcodes/`, and `assets/css/callout.css` differs only in `bun fmt`'s formatting. The contract is the shortcode names and arguments, which are settings on the publisher side (`calloutShortcodeName`, `mermaidShortcodeName`). No post currently uses either shortcode. They exist so that a future note with a callout or diagram renders instead of failing the build. The loaders belong to the site. Mermaid loads from jsDelivr, pinned to 11.16.0 with an SRI hash, through `partials/mermaid.html`. The site did not adopt the publisher's reference `mermaid.js`, which pins 10.9.1.
+`layouts/shortcodes/callout.html` and `mermaid.html` began as the reference copies in the retired `obsidian-publisher` plugin's `hugo-shortcodes/`. The contract is the shortcode names and arguments, which `publish.py` writes as `{{< callout >}}` and `{{< mermaid >}}`. No post currently uses either shortcode. They exist so that a future note with a callout or diagram renders instead of failing the build. The loaders belong to the site. Mermaid loads from jsDelivr, pinned to 11.16.0 with an SRI hash, through `partials/mermaid.html`. The site did not adopt the publisher's reference `mermaid.js`, which pins 10.9.1.
 
 Heavy assets load only on the pages that need them: `callout.css` and Mermaid when the page uses that shortcode, KaTeX (pinned 0.16.11, SRI) when `.Params.math` is set. A script added unconditionally to `baseof.html` would break that pattern. The pinning rule is consistent: code that runs in a reader's browser is pinned and hashed, and code that runs at build time floats (Hugo, Wrangler through `bunx`, the Brewfile). The exception is the Worker runtime itself, where `compatibility_date` is pinned.
 
 ## Seams
 
-**The publisher's seam** is one-way, carried by PRs, and invisible from inside this repository except in the commit log. The rules governing it are spread across the publisher's code, the vault's plugin settings and this repo's templates, and none of them can see the others.
+**The publisher's seam** is one-way, carried by PRs, and invisible from inside this repository except in the commit log. The rules governing it are spread across the publish script and this repo's templates, and neither can see the other.
 
 **Hugo defaults are part of that contract, held by not configuring them.** The publisher assumes `autoIDType: github` and `removePathAccents: false`. Its wikilinks are built from `contentDir`, so they assume a post lives at `/posts/<filename>/`. This site satisfies all three by leaving `hugo.yaml` silent on them. Adding a `permalinks` block, or changing either Markup setting, would break links and anchors the publisher has already written, and nothing on either side would notice.
 
@@ -91,7 +91,7 @@ It absorbs easily:
 - **Identity changes:** one edit to `params`.
 - **A new structural page:** a file under `content/`, a `menus.main` entry, and optionally `llmsSection` to choose its `llms.txt` heading.
 - **A new home-page format:** the four-step recipe.
-- **A new publisher shortcode:** a template under `layouts/shortcodes/` named to match the publisher's setting, mirrored to sandbox.
+- **A new publisher shortcode:** a template under `layouts/shortcodes/` named to match what `publish.py` writes, mirrored to sandbox.
 - **A heavy dependency:** a conditional partial.
 - **A change to the release schedule:** the cron expression, though see the release-time point above.
 
