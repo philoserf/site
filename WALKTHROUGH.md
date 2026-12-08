@@ -4,7 +4,7 @@
 
 This repository builds [philoserf.com](https://philoserf.com/), Mark Ayers's essays, as a static Hugo site served by a Cloudflare Worker. There is no theme: every template is in `layouts/`, every stylesheet in `static/`. There is also no application code beyond the eleven lines of `worker.js`.
 
-Two kinds of content pass through it. **Posts** (`content/posts/*.md`) arrive from the `obsidian-publisher` plugin as pull requests and are read-only here. **Structural pages** (`content/*.md`: home, About, Now, Uses, the two book lists) are edited by hand. Many posts are delivered with a future `date`. Hugo leaves them out of the build until that date passes, and a daily rebuild is what makes them appear.
+Two kinds of content pass through it. **Posts** (`content/posts/*.md`) arrive from the vault's `publish.py` script as pull requests and are read-only here. **Structural pages** (`content/*.md`: home, About, Now, Uses, the two book lists) are edited by hand. Many posts are delivered with a future `date`. Hugo leaves them out of the build until that date passes, and a daily rebuild is what makes them appear.
 
 There are three entry points:
 
@@ -440,7 +440,7 @@ The RSS feed (`index.xml`) and `sitemap.xml` have their own templates, `layouts/
 
 ### 9. Shortcodes and assets that load on demand
 
-Three shortcodes exist. `callout` and `mermaid` are copied from the publisher's reference templates in `obsidian-publisher/hugo-shortcodes/`, because the publisher writes `{{< callout … >}}` for Obsidian callouts and `{{< mermaid >}}` for Mermaid code blocks. No post uses either today. Without these templates, a note containing one would fail the build.
+Three shortcodes exist. `callout` and `mermaid` began as the retired `obsidian-publisher` plugin's reference templates, and `publish.py` writes `{{< callout … >}}` for Obsidian callouts and `{{< mermaid >}}` for Mermaid code blocks. No post uses either today. Without these templates, a note containing one would fail the build.
 
 `layouts/shortcodes/callout.html` — after its comment
 
