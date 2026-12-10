@@ -1,8 +1,8 @@
 ---
 title: Books I have read
 eyebrow: "What I have read"
-description: "My reading log since late 2022, by genre, with works from 1821 to 2026. It's incomplete: I've missed some and will again."
-lastmod: 2026-10-30
+description: "My reading log since late 2022, by genre, with works from 1821 to 2025. It's incomplete: I've missed some and will again."
+lastmod: 2026-12-09
 showUpdated: true
 aliases:
   - /posts/books-i-have-read/

@@ -5,7 +5,7 @@
 {{ $months := $pages.GroupByDate "2006-01" }}
   <p class="eyebrow">Published Monday, Wednesday, and Friday</p>
   <h1>Posts</h1>
-  <p class="archive-intro">Writing on philosophy, technology, civilization, identity, and the small crafts of attention. Newest first, with the archive organized by month.</p>
+  <p class="archive-intro">Newest first, by month.</p>
 
   <nav class="archive-nav" aria-label="Archive by month">
     {{ range $pages.GroupByDate "2006" }}

@@ -2,20 +2,20 @@
 title: Books I may read
 eyebrow: "What I may read"
 description: "Fiction, nonfiction, and series I may read, plus themed reading paths."
-lastmod: 2026-10-23
+lastmod: 2026-12-09
 showUpdated: true
 aliases:
   - /posts/books-i-may-read/
 ---
 
-## Up Next
+## Up next
 
 - _The Creative Habit_ by Twyla Tharp (2003)
 - _The Creative Act_ by Rick Rubin (2023)
 - _Apple: The First 50 Years_ by David Pogue (2026)
 - _Protocols_ by Andrew Huberman (2026)
 
-## Recently Added
+## Recently added
 
 - _Tales from the Vulgar Unicorn_ edited by Robert Lynn Asprin (1980)
 - _Shadows of Sanctuary_ edited by Robert Lynn Asprin (1981)
@@ -75,7 +75,7 @@ aliases:
 - _Courting the Wild Twin_ by Martin Shaw (2020)
 - _Against the Machine_ by Paul Kingsnorth (2025)
 
-### Consciousness and Meaning
+### Consciousness and meaning
 
 - _The Divided Self_ by R. D. Laing (1960)
 - _Experiencing and the Creation of Meaning_ by Eugene Gendlin (1962)
@@ -100,9 +100,9 @@ aliases:
 - _Caine Riordan_ by Charles E. Gannon (2014–2024)
 - _Broken Earth_ by N. K. Jemisin (2015–2017)
 
-## Curated Reading Paths
+## Reading paths
 
-### Military Science Fiction and Space Warfare
+### Military science fiction and space warfare
 
 - _The Face of Battle_ by John Keegan (1976): what combat is like for the soldier
 - _Supplying War_ by Martin van Creveld (1977): how armies are actually supplied
@@ -117,7 +117,7 @@ aliases:
 - _Revelation Space_ by Alastair Reynolds (2000): war under real physics
 - _The Praxis_ by Walter Jon Williams (2002): fleet strategy at scale
 
-### Medieval Social History
+### Medieval social history
 
 - _The Time Traveler's Guide to Medieval England_ by Ian Mortimer (2008): what daily life was like
 - _Life in a Medieval Village_ by Frances and Joseph Gies (1990): how a village was organized
@@ -125,7 +125,7 @@ aliases:
 - _Montaillou_ by Emmanuel Le Roy Ladurie (1975): one village's beliefs, rebuilt from Inquisition records
 - _The Good Men_ by Charmaine Craig (2002): a novel of the Cathars
 
-### Celtic Britain and Arthurian Legend
+### Celtic Britain and Arthurian legend
 
 - _The Mabinogion_ translated by Sioned Davies (2007): the Welsh myths themselves
 - _Asterix in Britain_ by René Goscinny and Albert Uderzo (1966): Romans meet Britons, played for laughs

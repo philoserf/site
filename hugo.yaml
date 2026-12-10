@@ -62,7 +62,7 @@ menus:
       pageRef: /about
       weight: 10
       params:
-        description: Who the author is
+        description: Who I am
     - name: Now
       pageRef: /now
       weight: 20

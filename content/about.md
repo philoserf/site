@@ -1,8 +1,8 @@
 ---
 title: About
 eyebrow: "Who I am"
-description: "Why I think in public, what I write about, and the principles behind it, shaped by military service, technology, nonprofit leadership, and retail."
-lastmod: 2026-12-08
+description: "Why I think in public, what I write about, and the principles behind it."
+lastmod: 2026-12-09
 aliases:
   - /why/
   - /hello/
@@ -16,7 +16,7 @@ Less what to believe than how to think: how to notice, how to connect ideas that
 
 I write about whatever survives sustained curiosity. Sometimes that is philosophy; as often it is software, golf, history, science, language, travel, or the design of everyday things. Subjects matter less than methods. Every discipline becomes more interesting once you ask why it developed the way it did and what it reveals about being human.
 
-I prefer first principles to convention, clarity to cleverness, and durable ideas to fashionable ones. I keep language precise and arguments grounded in observation. Most complexity is inherited rather than necessary.
+I prefer first principles to convention, clarity to cleverness, and durable ideas to fashionable ones. Most complexity is inherited rather than necessary.
 
 Life has taken me through military service, technology, nonprofit leadership, and retail, and through mountains, cities, and long walks with good books. Each taught the same lesson from a different direction: reality does not care about our stories, but it rewards careful attention.
 

@@ -25,7 +25,6 @@
 
   <section class="hero">
     <div class="hero-text">
-      <p class="eyebrow">Writing in public</p>
       <h1>{{ .Site.Params.home.headline }}</h1>
       <p class="hero-copy">{{ .Site.Params.description }}</p>
     </div>
@@ -39,7 +38,7 @@
         <p class="eyebrow">Featured post</p>
         <h2><a href="{{ .page.RelPermalink }}">{{ .page.Title }}</a></h2>
         <p>{{ .note }}</p>
-        <div class="meta"><time datetime="{{ .page.Date.Format "2006-01-02" }}">{{ .page.Date.Format "January 2, 2006" }}</time><span>Post</span></div>
+        <div class="meta"><time datetime="{{ .page.Date.Format "2006-01-02" }}">{{ .page.Date.Format "January 2, 2006" }}</time></div>
       </article>
       {{ end }}
     </div>

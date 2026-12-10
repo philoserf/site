@@ -39,6 +39,6 @@
       {{ end }}
     </header>
     <div class="content">{{ .Content }}</div>
-    {{ if eq .Section "posts" }}<aside class="continue"><p class="eyebrow">Continue reading</p><a href="{{ "/posts/" | relURL }}">Browse all posts &rarr;</a></aside>{{ end }}
+    {{ if eq .Section "posts" }}<aside class="continue"><a href="{{ "/posts/" | relURL }}">Browse all posts &rarr;</a></aside>{{ end }}
   </article>
 {{ end }}
