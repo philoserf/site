@@ -12,7 +12,7 @@ copyright branches dropped; this site sets neither. */ -}}
 	<channel>
 		<title>{{ .Site.Title }}</title>
 		<link>{{ .Permalink }}</link>
-		<description>Recent content on {{ .Site.Title }}</description>
+		<description>{{ site.Params.description }}</description>
 		<generator>Hugo</generator>
 		<language>{{ site.Language.Locale }}</language>
 		{{ if not .Date.IsZero }}

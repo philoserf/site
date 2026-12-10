@@ -2,7 +2,7 @@
 title: Uses
 eyebrow: "What I use"
 description: "The hardware, software, and golf clubs I actually use. Updated when reality changes."
-lastmod: 2026-11-19
+lastmod: 2026-12-09
 showUpdated: true
 aliases:
   - /defaults/
@@ -28,7 +28,7 @@ Only what's in daily use.
 - Programming pair, co-editor, and writing partner: Claude Code
 - Notes: Obsidian
 - Browser: Safari
-- Site: Hugo, published from Obsidian with my own plugin, served from Cloudflare
+- Site: Hugo, published from Obsidian with my own script, served from Cloudflare
 
 ## Golf
 
