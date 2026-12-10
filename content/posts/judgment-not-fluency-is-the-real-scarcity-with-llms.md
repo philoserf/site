@@ -4,14 +4,8 @@ description: A language model will write a thousand fluent words on anything, in
 date: 2026-12-10
 ---
 
-LLMs have made words nearly effortless to produce, but not worthwhile ideas.
+Anthropic's Claude became useful to me in December 2025.
 
-The scarcity has shifted. The challenge was once articulation; now it is discernment: knowing what is worth saying, what is being said, and when enough has been said.
+A language model will write a thousand fluent words on anything, in seconds. Fluency used to be the hard part. Now the hard part is judgment: knowing what is worth saying, and when enough has been said.
 
-Fluency is cheap. Judgment remains expensive.
-
-The most valuable thing a mature LLM can do is know when to stop.
-
-{{< callout note >}}
-LLMs became truly useful in December 2025.
-{{< /callout >}}
+The same holds for the model. The most valuable thing it can do is know when to stop.
