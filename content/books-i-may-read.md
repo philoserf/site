@@ -2,7 +2,7 @@
 title: Books I may read
 eyebrow: "What I may read"
 description: "Fiction, nonfiction, and series I may read, plus themed reading paths."
-lastmod: 2026-12-09
+lastmod: 2026-12-11
 showUpdated: true
 aliases:
   - /posts/books-i-may-read/
@@ -19,6 +19,7 @@ aliases:
 
 - _Tales from the Vulgar Unicorn_ edited by Robert Lynn Asprin (1980)
 - _Shadows of Sanctuary_ edited by Robert Lynn Asprin (1981)
+- _A History of the World in 6 Glasses_ by Tom Standage (2005)
 
 ## Fiction
 
