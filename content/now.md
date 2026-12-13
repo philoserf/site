@@ -26,16 +26,19 @@ Also: [books I have read]({{< relref "books-i-have-read" >}}) and [books I may r
 
 ## What I'm focused on
 
-- Preparing for winter
-- Enjoying autumn
-- Staying in touch with local place and time
+- Organizing my interior winter world
+- Staying active outdoors through winter
 - Improving my routine, a little at a time
+- Staying in touch with local place and time
 
 ## What I'm looking forward to
 
-- The family Thanksgiving gathering
 - [C&RBGC](https://crbgc.org) in June 2027
-- A trip to Ireland in autumn 2027
+- Seeing Sarah Silverman live
+- A family gathering, now in planning
+- The Dropkick Murphys on our wedding anniversary
+- Returning to Magic: The Gathering around the card table
+- Keeping my swing and exploring golf architecture at the Leaderboard
 
 ---
 
