@@ -2,7 +2,7 @@
 title: About
 eyebrow: "Who I am"
 description: "Why I think in public, what I write about, and the principles behind it."
-lastmod: 2026-12-09
+lastmod: 2026-12-13
 aliases:
   - /why/
   - /hello/
@@ -25,5 +25,7 @@ A thought is unfinished until I can share it. Writing is how I test whether some
 If you leave here asking better [questions]({{< relref "questions" >}}), even if you disagree with my answers, this site has done its job.
 
 I also write elsewhere: golf notes for [The Common & Recent Bogeymens Golf Club](https://crbgc.org/notes/), Magic: The Gathering at [Paper Magic](https://mtg.philoserf.com), and the Traveller tabletop RPG at [A Referee’s Notebook](https://traveller.philoserf.com).
+
+A one-line log of each day lives in my [.plan at plan.cat](https://plan.cat/~philoserf); `finger philoserf@plan.cat` reads it too.
 
 The easiest way to reach me: [mark@philoserf.com](mailto:mark@philoserf.com)

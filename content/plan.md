@@ -1,7 +1,7 @@
 ---
 title: Plan
 eyebrow: "finger philoserf@plan.cat"
-description: "My .plan file: what I'm doing now, the principles I keep, and a one-line log of each day."
+description: "My .plan file: the principles I keep and a one-line log of each day."
 ---
 
 {{< plan "https://plan.cat/~philoserf.txt" >}}
