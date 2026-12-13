@@ -2,7 +2,7 @@
 title: Now
 eyebrow: "Currently"
 description: "Where I am, what I'm reading, what I'm focused on, and what I'm looking forward to. Updated when reality changes."
-lastmod: 2026-10-23
+lastmod: 2026-12-13
 showUpdated: true
 aliases:
   - /posts/now/
@@ -39,4 +39,4 @@ Also: [books I have read]({{< relref "books-i-have-read" >}}) and [books I may r
 
 ---
 
-This is a [now page](https://nownownow.com/about). The idea comes from [Derek Sivers](https://sive.rs/now).
+This is a [now page](https://nownownow.com/about). The idea comes from [Derek Sivers](https://sive.rs/now). For the day-by-day version, see [my plan]({{< relref "plan" >}}).
