@@ -1,0 +1,15 @@
+{{/* The .plan served at finger philoserf@plan.cat, fetched at build time over
+     HTTPS. plan-push (dotfiles) is its only writer; the daily cron rebuild keeps
+     this copy at most a day behind. If plan.cat is down the build still passes
+     and the page links there instead: a failed fetch must not block the cron
+     that publishes future-dated posts. */}}
+{{ $url := .Get 0 }}
+{{ with try (resources.GetRemote $url) }}
+  {{ with .Err }}
+    <p><a href="{{ $url }}">Read it at plan.cat</a>.</p>
+  {{ else with .Value }}
+    <pre class="plan">{{ .Content }}</pre>
+  {{ else }}
+    <p><a href="{{ $url }}">Read it at plan.cat</a>.</p>
+  {{ end }}
+{{ end }}
