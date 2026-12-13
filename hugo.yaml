@@ -91,6 +91,12 @@ mediaTypes:
   text/vcard:
     suffixes: [vcf]
 
+caches:
+  # Remote fetches (the plan shortcode) are fresh on every build; the default
+  # maxAge of -1 would serve a local build its first copy forever.
+  getresource:
+    maxAge: 0
+
 outputFormats:
   llms:
     name: llms
