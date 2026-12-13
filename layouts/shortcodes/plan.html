@@ -7,8 +7,9 @@
 {{ with try (resources.GetRemote $url) }}
   {{ with .Err }}
     <p><a href="{{ $url }}">Read it at plan.cat</a>.</p>
-  {{ else with .Value }}
+  {{ else with .Value }}{{ if eq .MediaType.MainType "text" }}
     <pre class="plan">{{ .Content }}</pre>
+    {{ else }}<p><a href="{{ $url }}">Read it at plan.cat</a>.</p>{{ end }}
   {{ else }}
     <p><a href="{{ $url }}">Read it at plan.cat</a>.</p>
   {{ end }}
