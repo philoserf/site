@@ -27,8 +27,8 @@ Also: [books I have read]({{< relref "books-i-have-read" >}}) and [books I may r
 ## What I'm focused on
 
 - Organizing my interior winter world
-- Staying active outdoors through winter
 - Improving my routine, a little at a time
+- Staying active outdoors through winter
 - Staying in touch with local place and time
 
 ## What I'm looking forward to
