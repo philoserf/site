@@ -16,7 +16,7 @@ A projection tells you less about the future than about the person making it. It
 
 Read that way, a confident projection stops being a prophecy and becomes an argument. Arguments can be weighed. Prophecies can only be believed or dreaded.
 
-If most projections fail, the people who fare best hold their projections loosely, notice early when it is going wrong, and change course without embarrassment. Being wrong is guaranteed. Staying wrong is optional.
+If most projections fail, the people who fare best hold their projections loosely, notice early when they are going wrong, and change course without embarrassment. Being wrong is guaranteed. Staying wrong is optional.
 
 That shifts the work. Less effort goes into predicting, and more into watching—into the small, honest habit of asking, "What did I expect, and what actually happened?"
 
