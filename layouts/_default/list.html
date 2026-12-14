@@ -23,7 +23,7 @@
         {{ range .Pages }}
         <article class="archive-row">
           <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02" }}</time>
-          <div><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ partial "description.html" . }}</p></div>
+          <div><h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ partial "description.html" . | markdownify }}</p></div>
         </article>
         {{ end }}
       </div>

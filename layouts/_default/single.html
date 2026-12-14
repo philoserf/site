@@ -30,7 +30,7 @@
     <header class="article-head">
       {{ if eq .Section "posts" }}<p class="eyebrow">{{ .Params.eyebrow | default "Essay" }}</p>{{ else }}{{ with .Params.eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}{{ end }}
       <h1>{{ .Title }}</h1>
-      {{ with .Description }}<p class="deck">{{ . }}</p>{{ end }}
+      {{ with .Description }}<p class="deck">{{ . | markdownify }}</p>{{ end }}
       {{ if eq .Section "posts" }}
         {{ if not .Date.IsZero }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>{{ end }}
       {{ else if and .Params.showUpdated (not .Lastmod.IsZero) }}
