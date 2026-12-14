@@ -37,7 +37,7 @@
       <article class="featured">
         <p class="eyebrow">Featured post</p>
         <h2><a href="{{ .page.RelPermalink }}">{{ .page.Title }}</a></h2>
-        <p>{{ .note }}</p>
+        <p>{{ .note | markdownify }}</p>
         <div class="meta"><time datetime="{{ .page.Date.Format "2006-01-02" }}">{{ .page.Date.Format "January 2, 2006" }}</time></div>
       </article>
       {{ end }}
@@ -48,7 +48,7 @@
       <article class="post-row">
         <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
         <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2" }}</time>
-        <p>{{ partial "description.html" . }}</p>
+        <p>{{ partial "description.html" . | markdownify }}</p>
       </article>
       {{ end }}
     </div>
@@ -61,7 +61,7 @@
     </div>
     <div class="start-grid">
       {{ range $index, $item := partial "resolve-pagerefs.html" (dict "refs" .Site.Params.home.startHere "what" "startHere") }}
-        <article><span>{{ printf "%02d" (add $index 1) }}</span><div><h3><a href="{{ $item.page.RelPermalink }}">{{ $item.page.Title }}</a></h3><p>{{ $item.note }}</p></div></article>
+        <article><span>{{ printf "%02d" (add $index 1) }}</span><div><h3><a href="{{ $item.page.RelPermalink }}">{{ $item.page.Title }}</a></h3><p>{{ $item.note | markdownify }}</p></div></article>
       {{ end }}
     </div>
   </section>
