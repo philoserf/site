@@ -1,7 +1,7 @@
 ---
-date: 2027-02-01
-description: "The Hitchhiker's Guide carried two words on its cover: Don't panic. Most of the confident projections we hear today will miss. If no one knows what comes next, what is worth doing now?"
 title: Don't panic
+description: "The Hitchhiker's Guide carried two words on its cover: Don't panic. Most of the confident projections we hear today will miss. If no one knows what comes next, what is worth doing now?"
+date: 2027-02-01
 ---
 
 Don't panic. We have no idea what comes next. We never have. Most of our past projections have been wrong, and most of those you encounter today will be too.
