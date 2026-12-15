@@ -33,7 +33,6 @@ Also: [books I have read]({{< relref "books-i-have-read" >}}) and [books I may r
 
 ## What I'm looking forward to
 
-- Seeing [Sarah Silverman](https://www.sarahsilverman.com) live in June
 - A family gathering, now in planning
 - [The Dropkick Murphys](https://www.dropkickmurphys.com) on our wedding anniversary
 - Returning to [Magic: The Gathering](https://magic.wizards.com/en/how-to-play) around the card table
