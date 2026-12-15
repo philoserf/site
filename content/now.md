@@ -2,7 +2,7 @@
 title: Now
 eyebrow: "Currently"
 description: "Where I am, what I'm reading, what I'm focused on, and what I'm looking forward to. Updated when reality changes."
-lastmod: 2026-12-13
+lastmod: 2026-12-15
 showUpdated: true
 aliases:
   - /posts/now/
@@ -33,12 +33,12 @@ Also: [books I have read]({{< relref "books-i-have-read" >}}) and [books I may r
 
 ## What I'm looking forward to
 
-- [C&RBGC](https://crbgc.org) in June 2027
-- Seeing Sarah Silverman live
+- The [C&RBGC annual meeting](https://crbgc.org/notices/notice-of-2027-annual-meeting/) at Forest Dunes in June 2027
+- Seeing [Sarah Silverman](https://www.sarahsilverman.com) live in June
 - A family gathering, now in planning
-- The Dropkick Murphys on our wedding anniversary
-- Returning to Magic: The Gathering around the card table
-- Keeping my swing and exploring golf architecture at the Leaderboard
+- [The Dropkick Murphys](https://www.dropkickmurphys.com) on our wedding anniversary
+- Returning to [Magic: The Gathering](https://magic.wizards.com/en/how-to-play) around the card table
+- Keeping my swing and exploring golf architecture at [the Leaderboard](https://theleaderboardgolf.com)
 
 ---
 
