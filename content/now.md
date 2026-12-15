@@ -36,8 +36,8 @@ Also: [books I have read]({{< relref "books-i-have-read" >}}) and [books I may r
 - Seeing [Sarah Silverman](https://www.sarahsilverman.com) live in June
 - A family gathering, now in planning
 - [The Dropkick Murphys](https://www.dropkickmurphys.com) on our wedding anniversary
-- The [C&RBGC annual meeting](https://crbgc.org/notices/notice-of-2027-annual-meeting/) at Forest Dunes in June 2027
 - Returning to [Magic: The Gathering](https://magic.wizards.com/en/how-to-play) around the card table
+- The [C&RBGC annual meeting](https://crbgc.org/notices/notice-of-2027-annual-meeting/) at Forest Dunes in June 2027
 - Keeping my swing and exploring golf architecture at [the Leaderboard](https://theleaderboardgolf.com)
 
 ---
