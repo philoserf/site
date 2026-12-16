@@ -20,8 +20,10 @@
   {{ end }}
 {{ end }}
 {{ $featuredLinks := slice }}
-{{ range $featured }}{{ $featuredLinks = $featuredLinks | append .page.RelPermalink }}{{ end }}
-{{ $recent := where $posts "RelPermalink" "not in" $featuredLinks | first 4 }}
+{{ range $featured }}{{ $featuredLinks = $featuredLinks | append (partial "href.html" .page) }}{{ end }}
+{{ $recent := slice }}
+{{ range $posts }}{{ if not (in $featuredLinks (partial "href.html" .)) }}{{ $recent = $recent | append . }}{{ end }}{{ end }}
+{{ $recent = first 4 $recent }}
 
   <section class="hero">
     <div class="hero-text">
@@ -36,7 +38,7 @@
       {{ range $featured }}
       <article class="featured">
         <p class="eyebrow">Featured post</p>
-        <h2><a href="{{ .page.RelPermalink }}">{{ .page.Title }}</a></h2>
+        <h2><a href="{{ partial "href.html" .page }}">{{ .page.Title }}</a>{{ partial "pdf-mark.html" .page }}</h2>
         <p>{{ .note | markdownify }}</p>
         <div class="meta"><time datetime="{{ .page.Date.Format "2006-01-02" }}">{{ .page.Date.Format "January 2, 2006" }}</time></div>
       </article>
@@ -46,7 +48,7 @@
       <div class="section-heading"><h2>Recent</h2><a href="{{ "/posts/" | relURL }}">All posts</a></div>
       {{ range $recent }}
       <article class="post-row">
-        <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        <h3><a href="{{ partial "href.html" . }}">{{ .Title }}</a>{{ partial "pdf-mark.html" . }}</h3>
         <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2" }}</time>
         <p>{{ partial "description.html" . | markdownify }}</p>
       </article>

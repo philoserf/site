@@ -806,6 +806,22 @@ article > .article-head {
   text-transform: uppercase;
 }
 
+.article-head .pdf-link {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+}
+
+.format-mark {
+  margin-left: 0.5em;
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  vertical-align: middle;
+}
+
 .content {
   padding: 2rem 0;
   font-size: clamp(1.08rem, 1rem + 0.25vw, 1.2rem);

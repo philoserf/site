@@ -24,9 +24,9 @@ copyright branches dropped; this site sets neither. */ -}}
 		{{- range $pages }}
 			<item>
 				<title>{{ .Title }}</title>
-				<link>{{ .Permalink }}</link>
+				<link>{{ partial "href.html" . | absURL }}</link>
 				<pubDate>{{ .PublishDate.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
-				<guid>{{ .Permalink }}</guid>
+				<guid>{{ partial "href.html" . | absURL }}</guid>
 				<description>{{ .Summary | transform.XMLEscape | safeHTML }}</description>
 			</item>
 		{{- end }}
