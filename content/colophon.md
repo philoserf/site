@@ -7,7 +7,7 @@ lastmod: 2026-12-16
 
 ## Design
 
-The palette is alpine: snow, slate, and denim. The site follows your device between light and dark, and the dark scheme keeps the same blues against night slate. Pages are plain HTML and CSS with no theme underneath, and no script runs on a page unless it needs one.
+The palette is alpine: snow, slate, and denim. The site follows your device between light and dark, and the dark scheme turns to lighter blues against night slate. Pages are plain HTML and CSS with no theme underneath, and no script runs on a page unless it needs one.
 
 ## Typefaces
 
@@ -19,7 +19,7 @@ Every essay begins as a note in my [Obsidian](https://obsidian.md/) vault. A scr
 
 ## Tools
 
-The pages are built with [Hugo](https://gohugo.io/), with [Task](https://taskfile.dev/) running the build and checks and [Bun](https://bun.com/)’s formatter tidying the source. Diagrams are drawn by [Mermaid](https://mermaid.js.org/) on the pages that have them. A [Cloudflare Worker](https://workers.cloudflare.com/) serves the built site and rebuilds it each morning, so a post dated ahead appears on its day. The source is on [GitHub](https://github.com/philoserf/site).
+The pages are built with [Hugo](https://gohugo.io/), with [Task](https://taskfile.dev/) running the build and checks and [Bun](https://bun.com/)’s formatter tidying the source. A [Cloudflare Worker](https://workers.cloudflare.com/) serves the built site and rebuilds it each morning, so a post dated ahead appears on its day. The source is on [GitHub](https://github.com/philoserf/site).
 
 ## License
 

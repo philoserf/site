@@ -8,7 +8,7 @@ For a linear tour of the layouts, partials, and build pipeline, see [WALKTHROUGH
 
 ## What this repo is
 
-The rendering half of a two-repo writing pipeline. The author writes in an Obsidian vault (`~/notes`); the vault's `publish.py` script (run by its `/publish` skill) writes notes flagged `status: publish` into `content/posts/` here as Hugo markdown, by pull request. **Posts under `content/posts/` are output, not source — direct edits are overwritten on the next publish.** Only `content/_index.md`, `about.md`, `now.md`, `uses.md`, `books-i-have-read.md`, `books-i-may-read.md`, plus everything under `layouts/`, `static/`, `archetypes/`, `hugo.yaml`, and `Taskfile.yml`, are safely edited in this repo.
+The rendering half of a two-repo writing pipeline. The author writes in an Obsidian vault (`~/notes`); the vault's `publish.py` script (run by its `/publish` skill) writes notes flagged `status: publish` into `content/posts/` here as Hugo markdown, by pull request. **Posts under `content/posts/` are output, not source — direct edits are overwritten on the next publish.** Only `content/_index.md`, `about.md`, `colophon.md`, `now.md`, `questions.md`, `uses.md`, `books-i-have-read.md`, `books-i-may-read.md`, plus everything under `layouts/`, `static/`, `archetypes/`, `hugo.yaml`, and `Taskfile.yml`, are safely edited in this repo.
 
 ## Tasks
 
