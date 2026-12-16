@@ -24,7 +24,7 @@ Base URL: {{ .Site.BaseURL }}
 {{- end }}
 {{- end }}
 {{- range where .Site.RegularPages "Section" "posts" }}
-- [{{ .Title }}]({{ .Permalink }}){{ with .Date }} — {{ .Format "2006-01-02" }}{{ end }}
+- [{{ .Title }}]({{ partial "href.html" . | absURL }}){{ with .Date }} — {{ .Format "2006-01-02" }}{{ end }}
 {{- end }}
 
 ## Feeds

@@ -1,0 +1,8 @@
+{{- /* A post's link: its page, or its PDF when the post is listed but never
+rendered (a PDF-only note from the vault's publish.py). Relative; pipe it
+through absURL where a full URL is needed. */ -}}
+{{- $url := .RelPermalink -}}
+{{- if and (not $url) .Params.pdf -}}
+  {{- $url = .Params.pdf | relURL -}}
+{{- end -}}
+{{- return $url -}}

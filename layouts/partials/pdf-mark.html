@@ -1,0 +1,2 @@
+{{- /* Marks a listed post whose link opens its PDF instead of a page. */ -}}
+{{- if and (not .RelPermalink) .Params.pdf }} <span class="format-mark">PDF</span>{{ end -}}
