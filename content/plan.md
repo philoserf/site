@@ -8,4 +8,4 @@ description: "My .plan file: the principles I keep and a one-line log of each da
 
 ---
 
-A [.plan file](https://en.wikipedia.org/wiki/Finger_(protocol)) is the oldest kind of status page. This copy is rebuilt daily from [plan.cat](https://plan.cat/~philoserf), where `finger philoserf@plan.cat` reads it too.
+A [.plan file](<https://en.wikipedia.org/wiki/Finger_(protocol)>) is the oldest kind of status page. This copy is rebuilt daily from [plan.cat](https://plan.cat/~philoserf), where `finger philoserf@plan.cat` reads it too.
