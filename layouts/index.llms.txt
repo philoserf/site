@@ -12,6 +12,9 @@ Base URL: {{ .Site.BaseURL }}
 - [{{ .Name }}]({{ .URL | absURL }}): {{ .Params.description }}
 {{- end }}
 {{- end }}
+{{- with site.GetPage "/colophon" }}
+- [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
+{{- end }}
 
 ## Writing
 
