@@ -1,7 +1,9 @@
 ---
 title: Chemex brewing guide
 description: Step-by-step Chemex brewing guide with measurements, pour timing, and roast-specific adjustments for a balanced cup.
+eyebrow: Guide
 date: 2025-04-30
+pdf: /pdf/chemex-brewing-guide.pdf
 ---
 
 ## Measurements
