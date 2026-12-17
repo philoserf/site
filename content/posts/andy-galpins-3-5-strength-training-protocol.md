@@ -1,7 +1,9 @@
 ---
 title: Andy Galpin's 3-5 strength training protocol
 description: "Andy Galpin's 3-5 rule for strength: 3–5 days per week, exercises, reps, sets, and minutes of rest, using loads of 85%+ of one-rep max to maximize CNS and muscle fiber recruitment. Includes source links."
+eyebrow: Guide
 date: 2023-02-01
+pdf: /pdf/andy-galpins-3-5-strength-training-protocol.pdf
 ---
 
 Dr. Andy Galpin's strength training protocol:

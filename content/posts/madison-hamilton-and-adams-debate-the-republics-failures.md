@@ -3,6 +3,7 @@ title: Madison, Hamilton, and Adams debate the republic's failures
 description: "They convene without a formal call, in a room smaller than Philadelphia, with no gallery and no clerk. Madison opens with a confession: two failures he believed could not coincide in one republic now have."
 eyebrow: Fiction
 date: 2026-06-19
+pdf: /pdf/madison-hamilton-and-adams-debate-the-republics-failures.pdf
 ---
 
 They convene without a formal call. Someone—probably Madison—circulated a letter. The room is smaller than Philadelphia. There is no gallery, and no one has thought to bring a clerk.

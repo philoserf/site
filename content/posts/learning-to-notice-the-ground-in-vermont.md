@@ -3,6 +3,7 @@ title: Learning to notice the ground in Vermont
 description: We were not people who noticed the ground. Then the company sent us from a fourth-floor apartment to a Vermont farmhouse for six months, and when the power failed, the faucet went dry.
 eyebrow: Fiction
 date: 2026-06-26
+pdf: /pdf/learning-to-notice-the-ground-in-vermont.pdf
 ---
 
 We were not people who noticed the ground.

@@ -2,6 +2,7 @@
 title: Building a local lunar calendar for Rockford, Michigan
 description: A phone can give the instant of the new moon, yet most of us don't know when the ground thaws here. What would a calendar look like if it had to be watched?
 date: 2026-11-12
+pdf: /pdf/building-a-local-lunar-calendar-for-rockford-michigan.pdf
 ---
 
 A radically local pagan practice in Rockford, Michigan, would begin with an odd reversal. Modern people have clocks more accurate than anything imagined by the agricultural societies that organized their months by the Moon, yet most of us know less about the passage of time in the places where we live. We know when March begins but not when the ground thaws. We know the date of the autumnal equinox but not the week when the first hard frost usually reaches our neighborhood. We can get the exact instant of astronomical conjunction from a phone while remaining unaware that the first spring peepers began calling two nights earlier in the marsh down the road. The old lunar calendars were less precise in one sense and more intimate in another. They placed people inside a sequence of changes that had to be watched because livelihood depended on recognizing them. A naturalistic or atheopagan practice in Rockford could not recover that necessity, nor should it pretend to, but it could recover the habit of attention from which such calendars arose.
