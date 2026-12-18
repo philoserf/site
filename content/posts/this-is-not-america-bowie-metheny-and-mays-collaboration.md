@@ -20,6 +20,8 @@ The song appeared on Metheny's _The Falcon and the Snowman_ soundtrack album and
 
 As a model for collaboration, the track still holds up. The political themes land now as sharply as they did in 1985; questions about American identity and credibility have not gone away. Few partnerships achieve what this one did: three distinct voices producing a unified sound without anyone disappearing into the mix.
 
+See also: Lyrical themes in This Is Not America
+
 Sources:
 
 - [Official Charts: "This Is Not America"](https://www.officialcharts.com/songs/david-bowie-and-the-pat-metheny-group-this-is-not-america/)
