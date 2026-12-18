@@ -21,10 +21,3 @@ The word "just" needs separate scrutiny. It performs a reduction—matter is mer
 My position: the statement is a productive intuition. It points to two real things: mass and energy convert into each other, and confinement produces what we experience as solid matter. As a first approximation it earns its keep. But it fails as a precise ontological claim because it treats energy as a substance rather than a property, overstates the simplicity of stability, and ignores the conserved quantum numbers that distinguish one form of matter from another. A more defensible version: "What we call matter emerges from quantum fields whose excitations carry energy, and the persistence of those excitations under prevailing conditions is what gives matter its apparent solidity." Less elegant, but it keeps the insight without the metaphysical overreach.
 
 The original eight words still work as something other than physics. If matter is energy holding a shape, then everything we experience as solid and permanent is a pattern maintaining itself against entropy—and so are we. Most of the atoms in you a decade ago are gone, yet something persists. The shape holds. Until it doesn't, and the energy returns to less organized forms—which is as clean a description of mortality as physics can offer.
-
-Sources:
-
-- Particle Data Group, "Atomic and nuclear properties of the neutron" (2024): mean life 878.4 ± 0.5 s
-- Yang et al., "Proton Mass Decomposition from the QCD Energy Momentum Tensor," _Physical Review Letters_ 121, 212001 (2018)
-- Super-Kamiokande Collaboration, "Search for proton decay via p → e⁺π⁰ and p → μ⁺π⁰ with an enlarged fiducial volume in Super-Kamiokande I–IV," _Physical Review D_ 102, 112011 (2020)
-- "Atomic Tune-Up: How the Body Rejuvenates Itself," NPR, July 14, 2007: a 1953 Smithsonian annual report found 98 percent of the body's atoms replaced each year
