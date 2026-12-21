@@ -37,8 +37,4 @@ Sources:
 - David Bourget and David J. Chalmers, "What Do Philosophers Believe?," _Philosophical Studies_ 170 (2014): 465–500
 - Bernardo Kastrup, "The Universe in Consciousness," _Journal of Consciousness Studies_ 25, nos. 5–6 (2018): 125–155
 - David J. Chalmers, "Facing Up to the Problem of Consciousness," _Journal of Consciousness Studies_ 2, no. 3 (1995)
-- Keith Frankish, "Illusionism as a Theory of Consciousness," _Journal of Consciousness Studies_ 23, nos. 11–12 (2016): 11–39
-- Alfred North Whitehead, _Process and Reality_ (Macmillan, 1929)
-- Donald D. Hoffman and Chetan Prakash, "Objects of Consciousness," _Frontiers in Psychology_ 5 (2014)
 - Carl G. Hempel, "Reduction: Ontological and Linguistic Facets," in _Philosophy, Science, and Method: Essays in Honor of Ernest Nagel_ (St. Martin's Press, 1969): 179–199
-- Colin McGinn, "Can We Solve the Mind-Body Problem?," _Mind_ 98 (1989)
