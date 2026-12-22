@@ -5,34 +5,22 @@ date: 2025-12-22
 math: true
 ---
 
-AI agents transformed the mathematics of wasted time. Human productivity once meant serial processing—one task, one moment, one opportunity cost. Artificial agents introduced parallel execution.
+When a person with N agents scrolls aimlessly for an hour, the waste is no longer one hour lost. It is one hour plus N agent-hours never started.
 
-Human time waste carried a straightforward penalty: forgone value. Reading social media instead of writing meant one unwritten essay. Watching television instead of learning Spanish meant one day's progress lost. The opportunity cost was capped at what one person could have done in that hour.
+Wasted time once carried a simpler penalty. Reading social media instead of writing meant one unwritten essay. Watching television instead of learning Spanish meant one day's progress lost. The cost was capped at what one person could have done in that hour. Agents lift the cap. One person can now set research, code, analysis, drafts, and translation going at once, and each runs on its own once directed. The bottleneck has moved from doing the work to handing it out.
 
-AI agents alter this calculus by introducing multiplicative parallelism. A person can now simultaneously initiate research synthesis, code generation, data analysis, draft composition, and translation work. Each agent operates independently once directed.
+The new sum is $(\text{opportunity cost} \times 1) + (\text{opportunity cost} \times N)$. The arithmetic is right. The assumptions beneath it are wrong.
 
-"Unproductive time" no longer represents personal time squandered. It represents orchestration time squandered. The bottleneck moved from execution capacity to delegation capacity. When a human with N agents scrolls aimlessly for an hour, the waste is not one hour lost—it is one hour plus N agent-hours never initialized.
+The sum charges the agents' hour to the scrolling. But agents that run on their own don't need the hour. Five minutes of directing sets them to work, and the scrolling that follows costs what it always did: one hour of one person. The work comes back to be judged, and judging takes attention, but that is a claim on part of the hour, not on N times all of it. What idles the agents is the missing five minutes.
 
-This produces a new relationship between humans and productivity. Three dynamics emerge:
+The sum also prices every agent-hour like a person's own. Five mediocre outputs delegated at once may be worth less than one project carried through with full attention. The multiplier applies to the number of processes, not the quality of outcomes.
 
-_Attention becomes directional capacity._ The scarce resource shifts from "time to do work" to "attention to direct work." Human cognition is now primarily task formulation, quality assessment, and strategic prioritization rather than execution. Wasting attention means failing to use available productive capacity.
+Guilt takes the sum at face value. The old procrastinator thought, "I should have done this myself." The new one adds, "I should have delegated five other things while doing nothing." This guilt grows with the number of agents, and there can always be another agent, so a capacity that once sufficed now falls perpetually short. Abundant information did the same to reading: once, reading what was available was enough; now, reading anything feels like neglecting everything else.
 
-_Guilt compounds._ Traditional procrastination guilt emerged from personal failure: "I should have done this myself." The new guilt compounds: "I should have done this myself" plus "I should have delegated five other things while doing nothing." Psychological weight increases because perceived waste scales with available agents.
+Rest suffers first. People need downtime for synthesis, reflection, and creativity, but an hour of it now seems to cost N hours more. Rest becomes hardest to justify just when the work depends most on a clear head.
 
-_The definition of "productive" narrows and intensifies._ Activities once reasonably productive—personally executing routine tasks—become comparatively wasteful when agents could handle them. Only tasks requiring genuine human judgment, creativity, or decision-making authority qualify as optimal time use. This creates pressure toward constant operation at the highest cognitive level, which may exceed sustainable human capacity.
+Then the idea of productive work narrows. Routine tasks that once made a respectable day look wasteful when an agent could do them. Only judgment, creativity, and decisions still count, and no one can work at that pitch all day. Yet much of the meaning in work comes from the doing itself—the craft, the struggle, the gradual mastery. Hand all of that away and the output rises while the reason for doing it drains out.
 
-The equation reveals several contradictions:
+Productivity is instrumental, not terminal. It serves learning, creation, connection, security, and autonomy. Maximize the sum at their expense and it optimizes for the wrong variable entirely.
 
-_Rest._ Human cognition requires genuine downtime for synthesis, reflection, and creativity. But if "unproductive" time now wastes multiplied opportunity, rest itself becomes difficult to justify even when neurologically necessary. The pressure to constantly delegate creates exhaustion precisely where cognitive clarity is needed.
-
-_Quality._ Rapid parallel execution through agents can produce volume at the expense of depth. Five mediocre outputs delegated simultaneously may yield less long-term value than one deeply considered project executed with full attention. The multiplier applies to the number of processes, not the quality of outcomes.
-
-_Meaning._ Much of what humans find meaningful in work comes from the doing itself—the craft, the struggle, the gradual mastery. Outsourcing execution to agents may optimize productivity metrics while hollowing out the experiential satisfaction that makes work worthwhile. Efficiency and meaning do not always align.
-
-This shift mirrors historical patterns where new capabilities created new forms of inadequacy. The printing press made hand-copying obsolete but did not eliminate the value of careful reading. AI agents make serial human execution comparatively slow but do not eliminate the necessity of human judgment in directing agents.
-
-The equation $(\text{opportunity cost} \times 1) + (\text{opportunity cost} \times N)$ mathematically captures _multiplicative inadequacy_—the feeling that personal capacity, once sufficient, now falls perpetually short of available possibility. This resembles the experience of information abundance: once, reading what was available sufficed; now, with infinite content accessible, reading anything feels like neglecting everything else.
-
-The math is accurate. The deeper question is whether maximizing this equation serves human flourishing. Productivity is instrumental, not terminal. It serves purposes beyond itself: learning, creation, connection, security, autonomy. When pursuit of maximized productivity through agent multiplication undermines these underlying purposes, the equation optimizes for the wrong variable entirely.
-
-What appears as "wasted time" in the immediate calculation represents necessary cognitive recuperation, exploratory thinking, or simply being human in ways that resist quantification. Distinguishing genuine waste from necessary human existence is the only question the equation cannot answer.
+Some idle hours are wasted. Others are recuperation, or exploratory thinking, or simply being human in ways that resist quantification. The equation charges the same for all of them, because it cannot tell waste from rest.
