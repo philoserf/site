@@ -4,6 +4,7 @@
 
 Author: {{ .Site.Params.author }} ({{ .Site.Params.email }})
 Base URL: {{ .Site.BaseURL }}
+Markdown source: each page's `<link rel="alternate" type="text/markdown">` points to its file under {{ .Site.Params.markdownSource }}
 
 ## Pages
 

@@ -13,6 +13,8 @@ enableRobotsTXT: true
 taxonomies: {} # intentionally empty to disable tags and categories
 
 params:
+  # Where content/ is served as plain markdown: each page's rel=alternate link, and llms.txt
+  markdownSource: "https://raw.githubusercontent.com/philoserf/site/main/content/"
   author: "Mark Ayers"
   since: 2005
   description: "Short, plain, unhedged essays on thinking and cognition, civilization, and identity, with story and the small crafts of attention: coffee, calendars, kitchens, and code."
