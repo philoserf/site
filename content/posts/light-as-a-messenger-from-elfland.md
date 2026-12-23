@@ -18,7 +18,7 @@ it is not a journey at all.
 
 Light is a messenger from Elfland.
 
-It carries structure—a rhythm, a phase, a direction—  
+It carries structure—a rhythm, a phase, a direction—
 but no heartbeat to count the rhythm by.  
 It leaves no footprints, and takes no time to cross any space,  
 according to its own geometry.
@@ -29,7 +29,7 @@ It has simply connected two events:
 the star's fire and your perception.
 
 But when it reaches us,  
-we—bound to the fields we know—  
+we—bound to the fields we know—
 grant the messenger a story.
 
 We measure a billion light-years of distance.  
