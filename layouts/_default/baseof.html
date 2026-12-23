@@ -13,6 +13,7 @@
   <meta name="author" content="{{ .Site.Params.author }}">
 
   <link rel="canonical" href="{{ .Permalink }}">
+  {{ if .IsPage }}{{ with .File }}<link rel="alternate" type="text/markdown" href="{{ site.Params.markdownSource }}{{ .Path }}">{{ end }}{{ end }}
 
   <meta property="og:title" content="{{ $pageTitle }}">
   <meta property="og:description" content="{{ $description }}">
