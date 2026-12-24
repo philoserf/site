@@ -1,7 +1,7 @@
 ---
 title: Infinity as fiction and the imaginary as real
 description: A theory of everything will become clear, the claim goes, once we drop the fiction of infinity and grant the imaginary its reality. Half of that is shrewd. Which half?
-date: 2027-01-11
+date: 2027-01-15
 ---
 
 One claim runs: a theory of everything will become clear once we remove the fiction of infinity and embrace the reality of the imaginary component of complex numbers in domains that haven't completed the transformation. It is best understood as a metaphysical proposal wearing the vocabulary of physics, one that identifies two genuine sore points in foundational science and proposes that resolving our attitude toward them is what stands between us and unification. That diagnosis is partly shrewd and partly a category error, and the two halves are worth separating.

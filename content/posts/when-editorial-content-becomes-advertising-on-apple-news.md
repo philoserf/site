@@ -1,7 +1,7 @@
 ---
 title: When editorial content becomes advertising on Apple News
 description: On Apple News, ninety percent of what isn't advertising is advertising. The figure is rhetorical. The feeling behind it isn't.
-date: 2026-12-30
+date: 2026-12-28
 ---
 
 On Apple News, ninety percent of what isn't advertising is advertising. The figure is rhetorical, not statistical, but the claim names a recognizable experience: take away the labeled advertisements and much of what remains still seems built to sell, promote, convert, or cultivate a customer. Inside a news product, editorial content and commercial persuasion have blurred.

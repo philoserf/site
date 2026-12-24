@@ -1,7 +1,7 @@
 ---
 title: Accurately describing the present is how you predict the future
 description: '"The best way to describe the future is to accurately describe the present." It sounds like advice about forecasting. What if the hard part is not seeing ahead, but admitting what is already here?'
-date: 2027-02-03
+date: 2027-02-08
 ---
 
 "The best way to describe the future is to accurately describe the present" has the deceptive simplicity of a good aphorism: it sounds like practical advice about prediction, but it makes a radical claim about foresight itself. On its surface, it says that extrapolation from well-understood conditions beats speculation, that the person who sees clearly what is already happening will outperform the visionary conjuring scenarios from imagination. Beneath that pragmatic reading lies something more unsettling: most of what we call "the future" is already here, merely unevenly distributed or inadequately perceived.

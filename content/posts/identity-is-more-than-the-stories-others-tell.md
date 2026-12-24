@@ -1,7 +1,7 @@
 ---
 title: Identity is more than the stories others tell
 description: We aren't people, the claim goes, only the stories others tell about us. Then what are you doing when you correct a false rumor about yourself?
-date: 2026-12-28
+date: 2026-12-30
 ---
 
 The claim that we aren't people, only "the stories others tell about us," reduces identity to its social residue. It gets one thing right and then claims too much.

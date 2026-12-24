@@ -1,7 +1,7 @@
 ---
 title: The mind as a parliament of conflicting parts
 description: An hour after swearing off sugar, she faces a plate of cake. One faction cites the pact, another pleads a stressful day, a third picks up the fork. Tomorrow, which of them answers for it?
-date: 2027-01-04
+date: 2027-01-13
 ---
 
 Put a plate of cake in front of someone who has just declared, out loud, with conviction, that she is done eating sugar, and watch the parliament convene. One faction cites the pact made an hour ago. Another produces evidence that today has been stressful and exceptions exist for stressful days. A third, saying nothing, simply picks up the fork. This is not weakness of will in the moral sense your grandmother meant. It is closer to a hostile committee meeting where the minutes were never agreed upon and the gavel belongs to whoever grabs it first.

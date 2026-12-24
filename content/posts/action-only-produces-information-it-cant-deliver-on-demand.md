@@ -1,7 +1,7 @@
 ---
 title: Action only produces information it can't deliver on demand
 description: "Some answers arrive if you wait: tomorrow's weather, a pending verdict. Others exist only after you act. So what is the person who hesitates really waiting for?"
-date: 2027-02-05
+date: 2027-02-10
 ---
 
 Waiting assumes the missing fact will come to the person who waits. Often it won't. The claim that "action produces the very information inaction waits for" points to a split in what we don't know. Some uncertainty is exogenous: it clears up on its own schedule whatever anyone does. Tomorrow's weather, next quarter's interest rate, and the verdict in a pending trial will all arrive on time for the patient observer. Other uncertainty is endogenous: it exists only as the result of an intervention. Whether customers will pay for the product, whether the manuscript holds together past chapter three, whether the difficult conversation will go badly: nobody delivers these answers. They have to be produced, and the one who waits is waiting for a delivery that was never scheduled.

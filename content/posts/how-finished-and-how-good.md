@@ -1,7 +1,7 @@
 ---
 title: How finished, and how good
 description: A polished note can be slight, and the best idea in the vault can be three rough paragraphs. So which notes in an Obsidian vault are ready to publish, and which are worth finishing?
-date: 2027-02-24
+date: 2027-02-19
 pdf: /pdf/how-finished-and-how-good.pdf
 ---
 

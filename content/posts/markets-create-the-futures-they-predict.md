@@ -1,7 +1,7 @@
 ---
 title: Markets create the futures they predict
 description: "\"Markets don't predict the future, they create it.\" A rising valuation draws capital; a bank run vindicates its own panic. Where does forecasting end and causing begin?"
-date: 2027-02-08
+date: 2027-02-15
 ---
 
 "Markets don't predict the future, they create it" is a claim about causation disguised as a claim about forecasting. Its central insight is that markets are not passive observers of an independently unfolding world. They are participants in that world, and their judgments change what becomes possible.

@@ -1,7 +1,7 @@
 ---
 title: Tolkien's inclusive Faërie in On Fairy-Stories
 description: Tolkien's list of what Faërie holds begins with elves and dragons and ends with wine, bread, and ourselves. If we belong on the list, where is Faërie?
-date: 2027-01-05
+date: 2027-01-08
 ---
 
 Tolkien's catalog in "On Fairy-Stories" works by misdirection. It opens with the expected inventory—elves and fays, dwarfs and witches, trolls and giants and dragons—and then the repeated "besides" pivots the entire definition. What Faërie really contains is named in what follows: "the seas, the sun, the moon, the sky; and the earth, and all things that are in it." The fantastical creatures turn out to be inhabitants, not essence. On this account Faërie is the whole world rightly seen, and the monsters merely live in it.

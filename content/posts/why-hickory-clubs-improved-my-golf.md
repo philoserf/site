@@ -1,7 +1,7 @@
 ---
 title: Why hickory clubs improved my golf
 description: My golf has improved since I began playing with hickory-shafted replicas of antique clubs. A century of better technology says it shouldn't have. What does an unforgiving club give back?
-date: 2027-03-03
+date: 2027-02-26
 ---
 
 My golf has improved since I began playing with hickory-shafted replicas of antique clubs. Given a century of advancement in golf club technology, this deserves some consideration.

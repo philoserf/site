@@ -2,7 +2,7 @@
 title: Light as a messenger from Elfland
 description: In Dunsany's Elfland, time does not pass, and along a ray of light it doesn't either. So who counts the billion years a star's light spends reaching your eye?
 eyebrow: Poem
-date: 2027-02-22
+date: 2027-01-29
 math: true
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: Curated by failure
 description: Three dollars bought a gamble from the record shop's remainder bin, and most of what you took home was bad. Streaming holds more records and charges nothing extra to try one. So why isn't it the better bin?
-date: 2027-02-26
+date: 2027-02-05
 ---
 
 The record shop's remainder bin mixed everything together and charged almost nothing. Overlooked albums, commercial failures, genre experiments nobody asked for—all of it dumped into the same crate at two or three dollars apiece. You discovered things there in a way algorithms cannot replicate, because the crate was curated not by preference but by failure. The only filters were what the store couldn't sell and what you were willing to risk.
