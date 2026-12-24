@@ -1,7 +1,7 @@
 ---
 title: History has no seams, only continuity
 description: Nobody woke one morning to find that antiquity had ended. Yet we speak of ages and generations as if they had edges. Who drew them?
-date: 2026-12-31
+date: 2027-03-20
 ---
 
 All our ages emerged from a continuous stream of years. The divisions we impose on history—the Bronze Age, the Middle Ages, the Enlightenment, the Industrial Age—are retrospective constructions. Nobody woke one morning to discover that antiquity had ended.
