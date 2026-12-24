@@ -1,7 +1,7 @@
 ---
 title: Management process is now the bottleneck, not technology
 description: For half a century, when a business couldn't move, the honest explanation lived in the server room. The servers are fast now. So what is still slow?
-date: 2027-01-13
+date: 2027-01-11
 ---
 
 For half a century, when a business could not move, the honest explanation lived in the server room. The strategy was sound, the market was ready, the leadership was willing—and the systems could not deliver. Every ambition ran through a queue of capital requests, integration projects, and release schedules measured in quarters. Executives learned to think of technology the way farmers think of weather: a governing condition, occasionally cooperated with, never commanded. And because technology set the tempo, everything else in the organization tuned itself to it. Annual budgets, staged approvals, committee governance, the drawn-out project plan: all rational adaptations to a world where change was slow, expensive, and irreversible.

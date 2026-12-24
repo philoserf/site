@@ -1,7 +1,7 @@
 ---
 title: Free thinking becomes common sense
 description: Matthew Arnold thought the freethinking of one age became the common sense of the next, and called it progress. But what happens to the thinking once everyone agrees?
-date: 2027-03-05
+date: 2027-03-17
 ---
 
 "The freethinking of one age is the common-sense of the next," Matthew Arnold wrote in 1875, in the preface to _God and the Bible_. He meant it as a promise. Christianity would learn to transform beliefs it thought beyond change, and the new faith would call forth more effort in the individual than the old. This, he said, was progress. He was right about how ideas win and wrong about what winning does to them.

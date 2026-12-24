@@ -1,7 +1,7 @@
 ---
 title: Hindsight bias erases the uncertainty of past decisions
 description: '"Predictions are hard, especially about the future." The joke is a tautology. But what if predicting the past is hard too?'
-date: 2027-02-17
+date: 2027-02-24
 ---
 
 "Predictions are hard, especially about the future." The line has been pinned on Niels Bohr, Yogi Berra, and Mark Twain, but its earliest printings call it a Danish saying—fitting for a joke about how hard the past is to know. On its surface it is a tautology dressed as wisdom: every prediction is about the future, so the qualifier is redundant. The laugh comes from the cadence of insight wrapped around a circle.

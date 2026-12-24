@@ -1,7 +1,7 @@
 ---
 title: Unity requires common purpose, not unanimity
 description: '"United we stand" is easy to say, and unanimity is impossible to get. How much do people have to agree on before they can act together?'
-date: 2027-01-29
+date: 2027-02-01
 ---
 
 Our disunity limits our strength, but our diversity need not. Unity does not require unanimity, shared identity, common beliefs, or even mutual affection. It requires sufficient agreement on common purpose and a willingness to act together despite our differences.

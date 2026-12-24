@@ -1,7 +1,7 @@
 ---
 title: Fear is always future-oriented, even when about the past
 description: A sound like an old catastrophe makes you flinch. It looks like fear stuck in the past. What is it actually watching for?
-date: 2027-02-19
+date: 2027-03-03
 ---
 
 Fear is conventionally understood as a response to threat, something that flares in the present when danger appears. But even when fear looks backward, it does so to reach ahead. Fear is a strategy rather than a reaction, and its orientation is always toward the future.

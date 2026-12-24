@@ -1,7 +1,7 @@
 ---
 title: We live for the future, not the present
 description: Live in the moment, the advice goes. But an animal that lived only in the present would eat only when hungry and flee only when attacked. What, then, is the present for?
-date: 2027-02-10
+date: 2027-02-17
 ---
 
 We do not live in the now, because survival depends on anticipating what comes next. The present is where we act, but the future is what gives those actions their purpose.
