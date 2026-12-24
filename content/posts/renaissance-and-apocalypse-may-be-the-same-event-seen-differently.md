@@ -1,7 +1,7 @@
 ---
 title: Renaissance and apocalypse may be the same event seen differently
 description: Savonarola preached divine judgment in Florence, and Luther expected the end of days. We call their age the Renaissance. What will our own upheavals be called?
-date: 2026-12-29
+date: 2027-03-05
 ---
 
 The Renaissance is a retrospective judgment. Nineteenth-century historians named the period for what emerged from it, not for what it felt like to live through it.
