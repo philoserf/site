@@ -19,6 +19,3 @@ The feeling persists anyway, because objective frontiers were never the point. Y
 Sources:
 
 - Albert A. Michelson, "Some of the Objects and Methods of Physical Science," address at the dedication of the Ryerson Physical Laboratory, _University of Chicago Quarterly Calendar_ 3, no. 2 (August 1894): 12–15
-- Livy, _History of Rome_, preface, translated by B. O. Foster (Loeb, 1919)
-- Francis Fukuyama, "The End of History?" _The National Interest_ 16 (Summer 1989)
-- Nippon Foundation–GEBCO Seabed 2030, ["27.3% of World's Ocean Floor Now Mapped"](https://tnfsa.nippon-foundation.or.jp/news/2756701) (June 2025)
