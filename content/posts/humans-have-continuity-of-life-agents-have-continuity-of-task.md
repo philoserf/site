@@ -18,11 +18,11 @@ Your silence tells the agent nothing. It cannot tell whether you are thinking, d
 
 You should not have to maintain the agent's continuity. Expect a well-designed agent to preserve decisions, outstanding questions, assumptions, and progress, so you can pick the work back up without reconstructing the entire conversation.
 
-Your attention is the scarce resource. The agent's ability to produce another thousand words is not evidence that those words deserve a thousand words' worth of your attention. Expect it to make its work cheap to understand, evaluate, and direct.
-
 Nor should you have to keep pace with the agent. You can interrupt, change direction, return hours later, or abandon a line of inquiry without ceremony. The agent should absorb your gaps.
 
-Tools have always demanded your sustained attention. The bargain was simple: the tool supplied force or speed, and you supplied continuity, keeping the work's shape in your head from one moment to the next. Put the tool down and the work stopped where you left it, held only in memory. An agent reverses the bargain. It can hold the structure of the work while your attention moves elsewhere.
+Your attention is the scarce resource. The agent's ability to produce another thousand words is not evidence that those words deserve a thousand words' worth of your attention. Expect it to make its work cheap to understand, evaluate, and direct.
+
+Tools have always demanded your sustained attention. The bargain was simple: the tool supplied force or speed, and you supplied continuity, keeping the work's shape in your head from one moment to the next. Put the tool down and the work stopped where you left it. An agent reverses the bargain. It can hold the structure of the work while your attention moves elsewhere.
 
 The ideal is not a human who learns to think and work like an agent. It is an agent designed around the reality that humans do not.
 
