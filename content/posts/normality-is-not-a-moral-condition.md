@@ -4,7 +4,7 @@ description: After wars, pandemics, and collapses, commerce resumes and children
 date: 2027-01-02
 ---
 
-Civilization can return to "normal" after almost anything. That shows both human resilience and something disturbing in human adaptability.
+Civilization can return to "normal" after almost anything.
 
 Wars, genocides, pandemics, economic collapses, revolutions, and institutional betrayals eventually recede into history. Commerce resumes. Children go to school. People fall in love, pursue careers, and complain about ordinary inconveniences.
 
@@ -12,4 +12,4 @@ But normality is not restoration. The dead remain dead. Wealth has been redistri
 
 We should not mistake civilization's capacity to normalize almost anything for a capacity to heal, or the return of normality for evidence that justice has been done.
 
-Normality is not a moral condition. It is an accommodation to prevailing circumstances.
+Normality is not a moral condition. It is only what we have gotten used to.
