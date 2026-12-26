@@ -15,11 +15,3 @@ The claim overreaches when it treats commercial usefulness as proof of advertisi
 What matters is why an article exists: who chose its subject and what incentives shaped it. A newspaper may review a book because its editors judge it significant. Another publication may produce "The 15 Best Books to Read This Summer" because affiliate commissions make such lists profitable. Both may contain sincere judgments. Their institutional logic still differs. The first treats commerce as a possible consequence of editorial attention; the second treats editorial attention as an instrument of commerce.
 
 That is the distinction the claim exaggerates to make visible, and the one the feed erases. A reader scrolling Apple News cannot tell whether a piece was selected because somebody thought it important or because somebody discovered the topic monetizes well. The old advertisement announced that it was selling. The new one has learned to look like the reason you came.
-
-Sources:
-
-- Apple, [_Apple News_](https://www.apple.com/apple-news/) (Apple, accessed 2026-10-21)
-- Jack Nicas, [_Apple News's Radical Approach: Humans Over Machines_](https://www.nytimes.com/2018/10/25/technology/apple-news-humans-algorithms.html) (The New York Times, 2018)
-- Alex Sherman, [_Apple News+ has struggled to add subscribers since first week of launch in March, sources say_](https://www.cnbc.com/2019/11/14/apple-news-has-struggled-to-add-subscribers-since-march-launch.html) (CNBC, 2019)
-- [_Apple is selling Apple News ads directly for the first time_](https://www.axios.com/2024/11/19/apple-news-ads-direct-sales-publishers) (Axios, 2024)
-- John Gruber, [_The Ads on Apple News Continue to Suck, but at Least There Are a Lot of Them_](https://daringfireball.net/2026/07/ads_on_apple_news_suck) (Daring Fireball, 2026)

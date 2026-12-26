@@ -17,10 +17,3 @@ Inequality will force its way into politics through the systems it breaks. The p
 Newspapers and telegraph reshaped public awareness over a generation; today's networks do it in months, at a scale that breaks shared authority. People will stop agreeing not only on what is right but on what is real. Information will keep outrunning institutions: private and network-run substitutes for government will fill the gaps slower public ones leave, and trust will collapse and reset in cycles.
 
 The Gilded Age was coupled too, but narrowly: railroads and the banks that financed them, which is why the Panic of 1893 spread as far as it did. Now energy, compute, finance, and information form one system, and a shock in any of them reaches the rest. The cycle that took forty years then will run in twenty, with far less room for mistakes.
-
-Sources:
-
-- Paul Avrich, _The Haymarket Tragedy_ (Princeton University Press, 1984)
-- Charles Hoffmann, _The Depression of the Nineties_ (Journal of Economic History, 1956)
-- U.S. Congress, [_National Labor Relations Act_](https://www.archives.gov/milestone-documents/national-labor-relations-act) (National Archives, 1935)
-- Supreme Court of the United States, [_Standard Oil Co. of New Jersey v. United States_, 221 U.S. 1](https://www.govinfo.gov/content/pkg/USREPORTS-221/pdf/USREPORTS-221-1.pdf) (U.S. Reports, 1911)
