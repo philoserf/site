@@ -1,7 +1,7 @@
 ---
 title: A membrane is not a wall
-date: 2027-03-27
 description: In the clearest moments of contemplation, a truth seems to lie just out of reach, as if behind a membrane. A membrane lets things through. So why can't we pass?
+date: 2027-03-27
 ---
 
 In the clearest moments of contemplation comes a sense of existing in between: of a truth just beyond grasp, as though one could pass through a membrane into something else.
