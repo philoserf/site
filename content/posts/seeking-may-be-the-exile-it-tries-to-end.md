@@ -1,8 +1,9 @@
 ---
-description: In 1900 Lord Kelvin saw two clouds over a settled physics. They became relativity and quantum mechanics. If every answer opens more to ask, is the asking our road back to Eden, or what keeps us out?
 title: Seeking may be the exile it tries to end
+description: In 1900 Lord Kelvin saw two clouds over a settled physics. They became relativity and quantum mechanics. If every answer opens more to ask, is the asking our road back to Eden, or what keeps us out?
 date: 2027-03-24
 ---
+
 Suppose we began in a perfect Eden: a world complete and completed. Then we ate the fruit, and it gave us not knowledge but the compulsion to know. Since then, each time we seek, we find, and each finding opens more to seek.
 
 Science bears this out. Discovery is recursive. In 1900 Kelvin named two clouds over an otherwise settled physics; they became relativity and quantum mechanics. Quantum mechanics did not finish physics; it made it stranger. DNA gave biology more to ask. Anyone who declares a subject finished is, in this light, announcing a return to Eden, unaware that the seeking that brought them there guarantees more beyond it.
