@@ -13,11 +13,3 @@ Recognition comes slowly and often meets resistance. Mathematicians used imagina
 The shift happens when someone reframes the problem. Mathematicians stopped asking whether imaginary numbers exist and asked what structure they belong to. They stopped asking what zero means and asked what operations it permits. The concept stops being an exception and becomes part of a larger system that makes more sense than what preceded it. The blind spot was not in our vision but in our questions.
 
 Integration, once it comes, is total. The new primitive becomes so embedded that students cannot imagine mathematics without it. We lose access to the old way of seeing, which is why we struggle to identify our current blind spots—we cannot think our way back to the confusion that would reveal them.
-
-Sources:
-
-- J J O'Connor and E F Robertson, [_A history of Zero_](https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/) (MacTutor History of Mathematics, 2000)
-- J J O'Connor and E F Robertson, [_Brahmagupta_](https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/) (MacTutor History of Mathematics)
-- J J O'Connor and E F Robertson, [_Rafael Bombelli_](https://mathshistory.st-andrews.ac.uk/Biographies/Bombelli/) (MacTutor History of Mathematics, 2000)
-- Leo Rogers, [_The History of Negative Numbers_](https://nrich.maths.org/node/55920) (NRICH, University of Cambridge)
-- Raymond O. Wells Jr., [_The Origins of Complex Geometry in the 19th Century_](https://arxiv.org/abs/1504.04405) (arXiv, 2015)

@@ -30,8 +30,4 @@ The apocalypse and the Renaissance may be the same historical event, experienced
 
 Sources:
 
-- [Getty, Did Artists in the Renaissance Know They Were in the Renaissance?](https://www.getty.edu/news/did-artists-in-the-renaissance-know-they-were-in-the-renaissance/)
-- [Britannica, Girolamo Savonarola](https://www.britannica.com/biography/Girolamo-Savonarola)
-- Johann Heinz, [The "Summer That Will Never End": Luther's Longing for the "Dear Last Day" in His Sermon on Luke 21 (1531)](https://www.andrews.edu/library/car/cardigital/Periodicals/AUSS/1985-2/1985-2-04.pdf) (Andrews University Seminary Studies, 1985)
-- Arnold K. Garr, [Later Years: The Book of Prophecies and the Final Voyage](https://rsc.byu.edu/christopher-columbus-latter-day-saint-perspective/later-years-book-prophecies-final-voyage) (Religious Studies Center, Brigham Young University, 1992)
 - Ottavia Niccoli, [_Prophecy and People in Renaissance Italy_](https://press.princeton.edu/books/paperback/9780691008356/prophecy-and-people-in-renaissance-italy) (Princeton University Press, 1990)
