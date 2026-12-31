@@ -6,6 +6,8 @@ Personal essays by Mark Ayers on technology, strategy, and personal development,
 
 For a linear tour of the layouts, partials, and build pipeline, see [WALKTHROUGH.md](./WALKTHROUGH.md). For a theory of the codebase in Peter Naur's sense — the publisher relationship, the load-bearing abstractions, the seams, and what kinds of change the system is shaped to accommodate — see [THEORY.md](./THEORY.md).
 
+The [architectural decisions](./docs/adr/) explain how the site got here and what we tried along the way.
+
 ## What this repo is
 
 The rendering half of a two-repo writing pipeline. The author writes in an Obsidian vault (`~/notes`); the vault's `publish.py` script (run by its `/publish` skill) writes notes flagged `status: publish` into `content/posts/` here as Hugo markdown, by pull request. **Posts under `content/posts/` are output, not source — direct edits are overwritten on the next publish.** Only `content/_index.md`, `about.md`, `colophon.md`, `now.md`, `questions.md`, `uses.md`, `books-i-have-read.md`, `books-i-may-read.md`, plus everything under `layouts/`, `static/`, `archetypes/`, `hugo.yaml`, and `Taskfile.yml`, are safely edited in this repo.

@@ -4,6 +4,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Architecture
 
+Read [docs/adr/](./docs/adr/) before proposing architectural changes. For a new decision, follow the existing records, take the next four-digit number and link any replacement and its predecessor both ways.
+
 - **Config**: hugo.yaml. `enableGitInfo: true` — posts can omit `lastmod` and Hugo falls back to the git commit date; do not disable without auditing every post. `frontmatter.lastmod` puts a hand-set `lastmod` ahead of the git date, so structural pages keep the date their content last changed rather than their last commit.
 - **Layouts**: hand-rolled, no theme/submodule. `baseof.html` owns the `<main id="main">` element; templates override the `main-class` block (default `prose`).
 - **Archetypes**: archetypes/default.md (pages — `lastmod` only) and archetypes/posts.md (posts — `date` only, no `lastmod`); the asymmetry is load-bearing — posts deliberately omit `lastmod` so `enableGitInfo` backfills it from the git commit date
