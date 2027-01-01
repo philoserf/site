@@ -2,7 +2,7 @@
 title: About
 eyebrow: "Who I am"
 description: "Why I think in public, what I write about, and the principles behind it."
-lastmod: 2026-12-16
+lastmod: 2027-01-01
 aliases:
   - /why/
   - /hello/
@@ -25,6 +25,8 @@ A thought is unfinished until I can share it. Writing is how I test whether some
 If you leave here asking better [questions]({{< relref "questions" >}}), even if you disagree with my answers, this site has done its job.
 
 I also write elsewhere: golf notes for [The Common & Recent Bogeymens Golf Club](https://crbgc.org/notes/), Magic: The Gathering at [Paper Magic](https://mtg.philoserf.com), and the Traveller tabletop RPG at [A Referee’s Notebook](https://traveller.philoserf.com).
+
+I build small things for the web, too: [Shortlife](https://shortlife.philoserf.com), a clock that shows how much of your life you’ve lived, after Dries Depoorter’s original, and [Quill](https://quill.philoserf.com), Scott Malthouse’s letter-writing game for one player. The code for these and my other projects is in my [GitHub repositories](https://github.com/philoserf?tab=repositories).
 
 How the site is made is in the [colophon]({{< relref "colophon" >}}).
 
