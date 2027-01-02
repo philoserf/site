@@ -66,9 +66,7 @@ aliases:
 - _Dumarest of Terra_ by E. C. Tubb (1967–2008)
 - _Tales from the Vulgar Unicorn_ and _Shadows of Sanctuary_ (Thieves' World) edited by Robert Lynn Asprin (1980–1981)
 - _Memory, Sorrow and Thorn_ by Tad Williams (1988–1993)
-- _Realm of the Elderlings_ by Robin Hobb (1995–2017)
 - _World of the Five Gods_ by Lois McMaster Bujold (2001–2016)
-- _The First Law_ by Joe Abercrombie (2006–2008)
 - _Caine Riordan_ by Charles E. Gannon (2013–2024)
 - _Broken Earth_ by N. K. Jemisin (2015–2017)
 
