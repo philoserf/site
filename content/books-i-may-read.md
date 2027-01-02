@@ -121,16 +121,16 @@ aliases:
 
 ### Consciousness and meaning
 
+- _The Ego Tunnel_ by Thomas Metzinger (2009): the self as a model the brain builds
+- _The Embodied Mind_ by Francisco Varela, Evan Thompson, and Eleanor Rosch (1991): cognition as something a body does, with Buddhist practice as a method
+- _The Master and His Emissary_ by Iain McGilchrist (2009): the two hemispheres as two ways of attending to the world
 - _The Divided Self_ by R. D. Laing (1960): madness made intelligible from the inside
 - _Experiencing and the Creation of Meaning_ by Eugene Gendlin (1962): how felt experience comes before words and shapes them
 - _Re-Visioning Psychology_ by James Hillman (1975): psychology rebuilt around soul and image
-- _The Embodied Mind_ by Francisco Varela, Evan Thompson, and Eleanor Rosch (1991): cognition as something a body does, with Buddhist practice as a method
-- _The Ego Tunnel_ by Thomas Metzinger (2009): the self as a model the brain builds
-- _The Master and His Emissary_ by Iain McGilchrist (2009): the two hemispheres as two ways of attending to the world
 - _All Things Shining_ by Hubert Dreyfus and Sean Dorrance Kelly (2011): the Western classics read for meaning in a secular age
 
 ### Frank Lloyd Wright
 
-- _Frank Lloyd Wright's Fallingwater: The House and Its History_ by Donald Hoffmann (1978): how the house was designed and built, from the records
 - _Fallingwater: Frank Lloyd Wright_ by Robert McCarter (1994): the building itself, in drawings and photographs
+- _Frank Lloyd Wright's Fallingwater: The House and Its History_ by Donald Hoffmann (1978): how the house was designed and built, from the records
 - _Fallingwater Rising: Frank Lloyd Wright, E.J. Kaufmann, and America's Most Extraordinary House_ by Franklin Toker (2003): the client, the money, and the making of a legend
