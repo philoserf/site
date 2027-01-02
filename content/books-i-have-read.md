@@ -10,6 +10,8 @@ aliases:
 
 ## Finished in 2027
 
+- Nothing yet
+
 ## Fiction
 
 - _The Count of Monte Cristo_ by Alexandre Dumas (1844)
