@@ -2,28 +2,13 @@
 title: Books I have read
 eyebrow: "What I have read"
 description: "My reading log since late 2022, by genre, with works from 1821 to 2025. It's incomplete: I've missed some and will again."
-lastmod: 2026-12-09
+lastmod: 2027-01-02
 showUpdated: true
 aliases:
   - /posts/books-i-have-read/
 ---
 
-## Finished in 2026
-
-- _Wonderworks_ by Angus Fletcher (2021)
-- _Round Up_ by Ring Lardner (1929)
-- _Practical Mysticism_ by Evelyn Underhill (1914)
-- _A Philosophy of Walking_ by Frédéric Gros (2014)
-- _The Triumph of the Moon_ by Ronald Hutton (1999)
-- _Weaveworld_ by Clive Barker (1987)
-- _Ravenwood_ by Nathan Lowell (2011)
-- _Storythinking_ by Angus Fletcher (2023)
-- _Primal Intelligence_ by Angus Fletcher (2025)
-- _The Rise of the Dragon_ by George R. R. Martin (2022)
-- _Story Grid_ by Shawn Coyne (2015)
-- _A Monastery Within_ by Gil Fronsdal (2010)
-- _Confessions of an English Opium-Eater_ by Thomas De Quincey (1821)
-- _Naked Lunch_ by William S. Burroughs (1959)
+## Finished in 2027
 
 ## Fiction
 
@@ -31,6 +16,7 @@ aliases:
 - _The Importance of Being Earnest_ by Oscar Wilde (1899)
 - _The Wind in the Willows_ by Kenneth Grahame (1908)
 - _The King of Elfland's Daughter_ by Lord Dunsany (1924)
+- _Round Up_ by Ring Lardner (1929)
 - _Foundation_ by Isaac Asimov (1951)
 - _Casino Royale_ by Ian Fleming (1953)
 - _Live and Let Die_ by Ian Fleming (1954)
@@ -40,12 +26,14 @@ aliases:
 - _Dr. No_ by Ian Fleming (1958)
 - _A Canticle for Leibowitz_ by Walter M. Miller Jr. (1959)
 - _Goldfinger_ by Ian Fleming (1959)
+- _Naked Lunch_ by William S. Burroughs (1959)
 - _Space Viking_ by H. Beam Piper (1963)
 - _Tarnsman of Gor_ by John Norman (1966)
 - _The Winds of Gath_ by E. C. Tubb (1968)
 - _A Wizard of Earthsea_ by Ursula K. Le Guin (1968)
 - _The Dispossessed_ by Ursula K. Le Guin (1974)
 - _The Florians_ by Brian Stableford (1976)
+- _Weaveworld_ by Clive Barker (1987)
 - _Hyperion_ by Dan Simmons (1989)
 - _The Pillars of the Earth_ by Ken Follett (1989)
 - _Harlot's Ghost_ by Norman Mailer (1991)
@@ -65,6 +53,7 @@ aliases:
 - _The Singer's Gun_ by Emily St. John Mandel (2009)
 - _A Mighty Fortress_ by David Weber (2010)
 - _Out of the Dark_ by David Weber (2010)
+- _Ravenwood_ by Nathan Lowell (2011)
 - _The Lola Quartet_ by Emily St. John Mandel (2012)
 - _Manna_ by Marshall Brain (2012)
 - _Quarter Share_ by Nathan Lowell (2012)
@@ -107,6 +96,7 @@ aliases:
 - _Into the Light_ by David Weber and Chris Kennedy (2021)
 - _Sea of Tranquility_ by Emily St. John Mandel (2022)
 - _Little Rabbit_ by Alyssa Songsiridej (2022)
+- _The Rise of the Dragon_ by George R. R. Martin (2022)
 - _Hard Knocks_ by Nathan Lowell (2023)
 - _Working Class_ by Nathan Lowell (2023)
 - _School Days_ by Nathan Lowell (2023)
@@ -114,10 +104,13 @@ aliases:
 
 ## Nonfiction
 
+- _Confessions of an English Opium-Eater_ by Thomas De Quincey (1821)
+- _Practical Mysticism_ by Evelyn Underhill (1914)
 - _The Art of Mindful Living_ by Thích Nhất Hạnh (1991)
 - _The Anatomy of a Golf Course_ by Tom Doak (1992)
 - _The Spell of the Sensuous_ by David Abram (1996)
 - _Organizing from the Inside Out_ by Julie Morgenstern (1998)
+- _The Triumph of the Moon_ by Ronald Hutton (1999)
 - _Failing Forward_ by John C. Maxwell (2000)
 - _The Beginner's Guide to Healthy Eating_ by Andrew Weil (2003)
 - _Today Matters_ by John C. Maxwell (2004)
@@ -127,6 +120,7 @@ aliases:
 - _The Last Lecture_ by Randy Pausch and Jeffrey Zaslow (2008)
 - _Free_ by Chris Anderson (2009)
 - _The Secret to Teen Power_ by Paul Harrington (2009)
+- _A Monastery Within_ by Gil Fronsdal (2010)
 - _The Beginning of Infinity_ by David Deutsch (2011)
 - _The Righteous Mind_ by Jonathan Haidt (2012)
 - _Paperless_ by David Sparks (2012)
@@ -138,11 +132,16 @@ aliases:
 - _Markdown_ by David Sparks and Eddie Smith (2013)
 - _Email_ by David Sparks (2013)
 - _Presentations_ by David Sparks (2014)
+- _A Philosophy of Walking_ by Frédéric Gros (2014)
 - _Rising Strong_ by Brené Brown (2015)
+- _Story Grid_ by Shawn Coyne (2015)
 - _60 Mac Tips, Volume 2_ by David Sparks and Brett Terpstra (2017)
 - _iPhone Field Guide_ by David Sparks (2018)
 - _The Case Against Reality_ by Donald Hoffman (2019)
 - _In Praise of Walking_ by Shane O'Mara (2019)
 - _Breath_ by James Nestor (2020)
+- _Wonderworks_ by Angus Fletcher (2021)
 - _The Four Foundations of Golf_ by Jon Sherman (2022)
 - _Make Something Wonderful_ by Steve Jobs (2023)
+- _Storythinking_ by Angus Fletcher (2023)
+- _Primal Intelligence_ by Angus Fletcher (2025)
