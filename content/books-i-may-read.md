@@ -8,13 +8,6 @@ aliases:
   - /posts/books-i-may-read/
 ---
 
-## Up next
-
-- _The Creative Habit_ by Twyla Tharp (2003)
-- _The Creative Act_ by Rick Rubin (2023)
-- _Apple: The First 50 Years_ by David Pogue (2026)
-- _Protocols_ by Andrew Huberman (2026)
-
 ## Fiction
 
 - _The Street of Crocodiles_ by Bruno Schulz (1934)
@@ -57,6 +50,7 @@ aliases:
 - _Growing Up Absurd_ by Paul Goodman (1960)
 - _The Grammar of Fantasy_ by Gianni Rodari (1973)
 - _The Power Broker_ by Robert Caro (1974)
+- _The Creative Habit_ by Twyla Tharp (2003)
 - _A History of the World in 6 Glasses_ by Tom Standage (2005)
 - _Oration on the Dignity of Man: A New Translation and Commentary_ by Pico della Mirandola, edited by Francesco Borghesi, Michael Papio, and Massimo Riva (2012)
 - _This Changes Everything_ by Naomi Klein (2014)
@@ -68,7 +62,10 @@ aliases:
 - _The Age of Surveillance Capitalism_ by Shoshana Zuboff (2019)
 - _Fully Automated Luxury Communism_ by Aaron Bastani (2019)
 - _Courting the Wild Twin_ by Martin Shaw (2020)
+- _The Creative Act_ by Rick Rubin (2023)
 - _Against the Machine_ by Paul Kingsnorth (2025)
+- _Apple: The First 50 Years_ by David Pogue (2026)
+- _Protocols_ by Andrew Huberman (2026)
 
 ## Series
 
