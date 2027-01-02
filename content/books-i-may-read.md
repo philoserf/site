@@ -32,7 +32,6 @@ aliases:
 - _Wittgenstein's Mistress_ by David Markson (1988)
 - _Tigana_ by Guy Gavriel Kay (1990)
 - _The World at the End of Time_ by Frederik Pohl (1990)
-- _Aria: Canticle of the Monomyth_ by Christian Moore and Owen Seyler (1994)
 - _Permutation City_ by Greg Egan (1994)
 - _Galatea 2.2_ by Richard Powers (1995)
 - _The Lions of Al-Rassan_ by Guy Gavriel Kay (1995)
@@ -99,7 +98,6 @@ aliases:
 - _The Forever War_ by Joe Haldeman (1974): Vietnam as interstellar war
 - _The Mercenary_ by Jerry Pournelle (1977): soldiering as a business
 - _Hammer's Slammers_ by David Drake (1979): mercenary tank warfare, told from the ground
-- _Sky Raiders_ by William H. Keith Jr. (1982): space marines
 - _Revelation Space_ by Alastair Reynolds (2000): war under real physics
 - _The Praxis_ by Walter Jon Williams (2002): fleet strategy at scale
 
