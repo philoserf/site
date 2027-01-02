@@ -2,7 +2,7 @@
 title: Books I may read
 eyebrow: "What I may read"
 description: "Fiction, nonfiction, and series I may read, plus themed reading paths."
-lastmod: 2026-12-11
+lastmod: 2027-01-02
 showUpdated: true
 aliases:
   - /posts/books-i-may-read/
@@ -15,30 +15,23 @@ aliases:
 - _Apple: The First 50 Years_ by David Pogue (2026)
 - _Protocols_ by Andrew Huberman (2026)
 
-## Recently added
-
-- _Tales from the Vulgar Unicorn_ edited by Robert Lynn Asprin (1980)
-- _Shadows of Sanctuary_ edited by Robert Lynn Asprin (1981)
-- _A History of the World in 6 Glasses_ by Tom Standage (2005)
-
 ## Fiction
 
+- _The Street of Crocodiles_ by Bruno Schulz (1934)
 - _Gormenghast_ by Mervyn Peake (1950)
 - _Pale Fire_ by Vladimir Nabokov (1962)
-- _The Street of Crocodiles_ by Bruno Schulz (1963)
-- _Three Trapped Tigers_ by Guillermo Cabrera Infante (1971)
-- _Invisible Cities_ by Italo Calvino (1974)
-- _The Box Man_ by Kobo Abe (1974)
+- _Three Trapped Tigers_ by Guillermo Cabrera Infante (1967)
+- _Invisible Cities_ by Italo Calvino (1972)
+- _The Box Man_ by Kobo Abe (1973)
 - _Dhalgren_ by Samuel R. Delany (1975)
 - _JR_ by William Gaddis (1975)
 - _Kingdoms of Elfin_ by Sylvia Townsend Warner (1977)
+- _Dictionary of the Khazars_ by Milorad Pavić (1984)
 - _The Alchemist_ by Paulo Coelho (1988)
-- _Dictionary of the Khazars_ by Milorad Pavić (1988)
 - _Eternity_ by Greg Bear (1988)
 - _Wittgenstein's Mistress_ by David Markson (1988)
-- _The World at the End of Time_ by Frederik Pohl (1990)
 - _Tigana_ by Guy Gavriel Kay (1990)
-- _Aria: Canticle of the Monomyth_ by Christian Moore and Owen Seyler (1994)
+- _The World at the End of Time_ by Frederik Pohl (1990)
 - _Permutation City_ by Greg Egan (1994)
 - _Galatea 2.2_ by Richard Powers (1995)
 - _The Lions of Al-Rassan_ by Guy Gavriel Kay (1995)
@@ -49,9 +42,9 @@ aliases:
 - _Jonathan Strange & Mr Norrell_ by Susanna Clarke (2004)
 - _Remainder_ by Tom McCarthy (2005)
 - _House of Suns_ by Alastair Reynolds (2008)
+- _A Death in the Family_ by Karl Ove Knausgård (2009)
 - _How to Live Safely in a Science Fictional Universe_ by Charles Yu (2010)
 - _Under Heaven_ by Guy Gavriel Kay (2010)
-- _A Death in the Family_ by Karl Ove Knausgård (2012)
 - _Outline_ by Rachel Cusk (2014)
 - _Eleanor Oliphant Is Completely Fine_ by Gail Honeyman (2017)
 - _Sing, Unburied, Sing_ by Jesmyn Ward (2017)
@@ -64,33 +57,24 @@ aliases:
 - _Growing Up Absurd_ by Paul Goodman (1960)
 - _The Grammar of Fantasy_ by Gianni Rodari (1973)
 - _The Power Broker_ by Robert Caro (1974)
+- _A History of the World in 6 Glasses_ by Tom Standage (2005)
 - _Oration on the Dignity of Man: A New Translation and Commentary_ by Pico della Mirandola, edited by Francesco Borghesi, Michael Papio, and Massimo Riva (2012)
 - _This Changes Everything_ by Naomi Klein (2014)
+- _Utopia for Realists_ by Rutger Bregman (2014)
 - _The Attention Merchants_ by Tim Wu (2016)
 - _The River of Consciousness_ by Oliver Sacks (2017)
-- _Utopia for Realists_ by Rutger Bregman (2017)
 - _21 Lessons for the 21st Century_ by Yuval Noah Harari (2018)
 - _Asceticism of the Mind_ by Inbar Graiver (2018)
-- _Fully Automated Luxury Communism_ by Aaron Bastani (2019)
 - _The Age of Surveillance Capitalism_ by Shoshana Zuboff (2019)
+- _Fully Automated Luxury Communism_ by Aaron Bastani (2019)
 - _Courting the Wild Twin_ by Martin Shaw (2020)
 - _Against the Machine_ by Paul Kingsnorth (2025)
 
-### Consciousness and meaning
-
-- _The Divided Self_ by R. D. Laing (1960)
-- _Experiencing and the Creation of Meaning_ by Eugene Gendlin (1962)
-- _Re-Visioning Psychology_ by James Hillman (1975)
-- _The Embodied Mind_ by Francisco Varela, Evan Thompson, and Eleanor Rosch (1991)
-- _The Ego Tunnel_ by Thomas Metzinger (2009)
-- _The Master and His Emissary_ by Iain McGilchrist (2009)
-- _All Things Shining_ by Hubert Dreyfus and Sean Dorrance Kelly (2011)
-
 ## Series
 
-- _Dumarest of Terra_ by E. C. Tubb (1968–2008)
+- _Dumarest of Terra_ by E. C. Tubb (1967–2008)
+- _Tales from the Vulgar Unicorn_ and _Shadows of Sanctuary_ (Thieves' World) edited by Robert Lynn Asprin (1980–1981)
 - _Memory, Sorrow and Thorn_ by Tad Williams (1988–1993)
-- ~~_The Wheel of Time_ by Robert Jordan and Brandon Sanderson (1990–2013)~~ REJECTED
 - _Realm of the Elderlings_ by Robin Hobb (1995–2017)
 - _Malazan Book of the Fallen_ by Steven Erikson (1999–2011)
 - _Kushiel's Legacy_ by Jacqueline Carey (2001–2008)
@@ -98,7 +82,7 @@ aliases:
 - _The First Law_ by Joe Abercrombie (2006–2008)
 - _The Stormlight Archive_ by Brandon Sanderson (2010–present)
 - _Broken Empire_ by Mark Lawrence (2011–2013)
-- _Caine Riordan_ by Charles E. Gannon (2014–2024)
+- _Caine Riordan_ by Charles E. Gannon (2013–2024)
 - _Broken Earth_ by N. K. Jemisin (2015–2017)
 
 ## Reading paths
@@ -114,7 +98,6 @@ aliases:
 - _The Forever War_ by Joe Haldeman (1974): Vietnam as interstellar war
 - _The Mercenary_ by Jerry Pournelle (1977): soldiering as a business
 - _Hammer's Slammers_ by David Drake (1979): mercenary tank warfare, told from the ground
-- _Sky Raiders_ by William H. Keith Jr. (1982): space marines
 - _Revelation Space_ by Alastair Reynolds (2000): war under real physics
 - _The Praxis_ by Walter Jon Williams (2002): fleet strategy at scale
 
@@ -138,6 +121,16 @@ aliases:
 - _Isolde, Queen of the Western Isle_ by Rosalind Miles (2002): Tristan and Isolde as romance
 - _The High Kings_ by Joy Chant (1983): Arthur's Celtic ancestors, told as tales at his court
 - _Down the Long Wind_ by Gillian Bradshaw (1980–1982): Gawain's story, to finish
+
+### Consciousness and meaning
+
+- _The Divided Self_ by R. D. Laing (1960)
+- _Experiencing and the Creation of Meaning_ by Eugene Gendlin (1962)
+- _Re-Visioning Psychology_ by James Hillman (1975)
+- _The Embodied Mind_ by Francisco Varela, Evan Thompson, and Eleanor Rosch (1991)
+- _The Ego Tunnel_ by Thomas Metzinger (2009)
+- _The Master and His Emissary_ by Iain McGilchrist (2009)
+- _All Things Shining_ by Hubert Dreyfus and Sean Dorrance Kelly (2011)
 
 ### Frank Lloyd Wright
 
