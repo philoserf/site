@@ -10,8 +10,11 @@ aliases:
 
 ## Fiction
 
+- _Siddhartha_ by Hermann Hesse (1922)
 - _The Street of Crocodiles_ by Bruno Schulz (1934)
 - _Gormenghast_ by Mervyn Peake (1950)
+- _The Broken Sword_ by Poul Anderson (1954)
+- _The Hunter_ by Richard Stark (1962)
 - _Pale Fire_ by Vladimir Nabokov (1962)
 - _Three Trapped Tigers_ by Guillermo Cabrera Infante (1967)
 - _Invisible Cities_ by Italo Calvino (1972)
@@ -40,15 +43,20 @@ aliases:
 - _Outline_ by Rachel Cusk (2014)
 - _Sing, Unburied, Sing_ by Jesmyn Ward (2017)
 - _The Book of Elsewhere_ by Keanu Reeves and China Miéville (2024)
+- _The End of Everything_ by M. John Harrison (2026)
 
 ## Nonfiction
 
 - _Walden_ by Henry David Thoreau (1854)
 - _Growing Up Absurd_ by Paul Goodman (1960)
+- _The Tacit Dimension_ by Michael Polanyi (1966)
 - _The Grammar of Fantasy_ by Gianni Rodari (1973)
 - _The Power Broker_ by Robert Caro (1974)
+- _Hare Brain, Tortoise Mind_ by Guy Claxton (1997)
+- _Seeing Like a State_ by James C. Scott (1998)
 - _The Creative Habit_ by Twyla Tharp (2003)
 - _A History of the World in 6 Glasses_ by Tom Standage (2005)
+- _The Anatomy of Story_ by John Truby (2007)
 - _Oration on the Dignity of Man: A New Translation and Commentary_ by Pico della Mirandola, edited by Francesco Borghesi, Michael Papio, and Massimo Riva (2012)
 - _Utopia for Realists_ by Rutger Bregman (2014)
 - _The Attention Merchants_ by Tim Wu (2016)
@@ -91,6 +99,7 @@ aliases:
 - _The Time Traveler's Guide to Medieval England_ by Ian Mortimer (2008): what daily life was like
 - _Life in a Medieval Village_ by Frances and Joseph Gies (1990): how a village was organized
 - _The Return of Martin Guerre_ by Natalie Zemon Davis (1983): a microhistory that reads like a detective story
+- _Giovanni and Lusanna_ by Gene Brucker (1986): a Florentine marriage dispute, rebuilt from a notary's records
 - _Montaillou_ by Emmanuel Le Roy Ladurie (1975): one village's beliefs, rebuilt from Inquisition records
 - _The Good Men_ by Charmaine Craig (2002): a novel of the Cathars
 
@@ -107,6 +116,12 @@ aliases:
 - _The High Kings_ by Joy Chant (1983): Arthur's Celtic ancestors, told as tales at his court
 - _Down the Long Wind_ by Gillian Bradshaw (1980–1982): Gawain's story, to finish
 
+### Time and space
+
+- _Reality Is Not What It Seems_ by Carlo Rovelli (2014): the road from Greek atomism to quantum gravity
+- _The End of Time_ by Julian Barbour (1999): time as something that emerges, not something fundamental
+- _The Emperor's New Mind_ by Roger Penrose (1989): computers, minds, and the laws of physics
+
 ### Consciousness and meaning
 
 - _The Ego Tunnel_ by Thomas Metzinger (2009): the self as a model the brain builds
@@ -122,3 +137,14 @@ aliases:
 - _Fallingwater: Frank Lloyd Wright_ by Robert McCarter (1994): the building itself, in drawings and photographs
 - _Frank Lloyd Wright's Fallingwater: The House and Its History_ by Donald Hoffmann (1978): how the house was designed and built, from the records
 - _Fallingwater Rising: Frank Lloyd Wright, E.J. Kaufmann, and America's Most Extraordinary House_ by Franklin Toker (2003): the client, the money, and the making of a legend
+
+### Golf course architecture
+
+- _Grounds for Golf_ by Geoff Shackelford (2003): the introduction for a reader coming to the subject cold
+- _The Golf Courses of the British Isles_ by Bernard Darwin (1910): the first great book of golf course writing
+- _Golf Architecture_ by Alister MacKenzie (1920): short, plain, and foundational
+- _The Links_ by Robert Hunter (1926): a socialist writer, and one of the sharpest on naturalism
+- _Golf Architecture in America_ by George Thomas (1927): where the strategic, heroic, and penal taxonomy begins
+- _The Architectural Side of Golf_ by H. N. Wethered and Tom Simpson (1929): the most theoretical Golden Age treatise, on why a hole works
+- _The World Atlas of Golf_ edited by Pat Ward-Thomas (1976): the survey, with hole diagrams that teach you to read a routing
+- _Bury Me in a Pot Bunker_ by Pete Dye (1995): the maximalist explaining himself, as a counterweight
